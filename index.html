@@ -5,31 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LabNova — نظام إدارة المختبرات</title>
 <meta name="claude:search" content="صفحة تعريف وتنزيل لنظام LabNova لإدارة المختبرات الطبية، بالعربي ومن اليمين لليسار. تعرض رحلة العينة من الاستقبال للتقرير، ولقطات حقيقية من النظام، وربط أجهزة التحليل، وقسم تنزيل نسخة ويندوز. تصميم داكن فخم بالكحلي والذهبي مع حركة سينمائية عند التمرير.">
-<meta name="description" content="LabNova — نظام عربي متكامل لإدارة المختبرات الطبية: الاستقبال، ربط أجهزة التحليل، التقارير، واتساب، الصندوق، والأطباء. نزّل النسخة التجريبية مجاناً.">
+<meta name="description" content="LabNova من الذهبي جروب — نظام عربي لإدارة المختبرات الطبية: جهاز التحليل يرسل النتيجة للنظام، وتوصل للمريض على الواتساب. الاستقبال، الصندوق، الأطباء. جرّبه مجاناً 14 يوم.">
+<meta name="author" content="الذهبي جروب">
 <meta name="theme-color" content="#04131c">
 <link rel="icon" type="image/svg+xml" href="img/icon.svg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LabNova — نظام إدارة المختبرات الطبية">
-<meta property="og:description" content="نظام عربي متكامل للمختبرات: الاستقبال، ربط أجهزة التحليل، التقارير والواتساب، الصندوق والأطباء. جرّبه مجاناً 14 يوم.">
+<meta property="og:description" content="جهاز التحليل يرسل النتيجة، والنظام يكتبها، والمريض يستلمها على الواتساب. نظام مختبرات عربي من الذهبي جروب، جرّبه مجاناً 14 يوم.">
 <meta property="og:image" content="https://alzahaby21.github.io/labnova/img/og.jpg">
 <meta property="og:url" content="https://alzahaby21.github.io/labnova/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://alzahaby21.github.io/labnova/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,600;1,800&family=IBM+Plex+Mono:wght@400;500&family=Open+Sans:ital,wght@1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Barlow+Condensed:ital,wght@1,600;1,800&display=swap" rel="stylesheet">
 <script>
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.documentElement.classList.add('sx-js');
-    setTimeout(function () { if (!window.gsap) document.documentElement.classList.remove('sx-js'); }, 3500);
-  }
+  (function () {
+    var d = document.documentElement, n = navigator, c = n.connection || {};
+    var cores = n.hardwareConcurrency || 8, mem = n.deviceMemory || 8;
+    var lite = cores <= 2 || mem <= 2 || (cores <= 4 && mem <= 4) || c.saveData === true;
+    if (lite) d.classList.add('lite');
+    var seen = false; try { seen = sessionStorage.getItem('lnIntro') === '1'; sessionStorage.setItem('lnIntro', '1'); } catch (e) {}
+    if (!lite && !seen && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      d.classList.add('sx-js');
+      setTimeout(function () { if (!window.gsap) d.classList.remove('sx-js'); }, 2500);
+    }
+  })();
 </script>
 <style>
 :root{color-scheme:dark;
   --bg:#04131c;--bg2:#071d29;--panel:#0a2534;--line:#163e52;--ink:#eaf3f6;--mute:#8ca6b3;
   --g:#d8b25c;--g2:#f3dc9a;--t:#2dd4bf;
   --kufi:'Noto Kufi Arabic',system-ui,sans-serif;--body:'IBM Plex Sans Arabic',system-ui,sans-serif;
-  --lat:'Barlow Condensed','Arial Narrow',sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+  --lat:'Barlow Condensed','Arial Narrow',sans-serif;--mono:ui-monospace,Consolas,'Courier New',monospace}
 *{box-sizing:border-box;min-width:0}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
 html{scroll-padding-top:80px;overflow-x:clip}
@@ -54,7 +62,7 @@ h1,h2,h3{font-family:var(--kufi);margin:0;line-height:1.2}
 html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b11;place-items:center}
 .cur-in{display:grid;justify-items:center;gap:18px}
 .cur-mark{width:74px;height:74px}
-.cur-word{font:italic 800 44px/1 'Open Sans',var(--lat);letter-spacing:1px}
+.cur-word{font:italic 800 44px/1 var(--lat);letter-spacing:1px}
 .cur-word b{color:var(--g)}
 .cur-bar{width:180px;height:2px;background:#123445;overflow:hidden}
 .cur-bar i{display:block;height:100%;width:100%;background:var(--g);transform-origin:right;transform:scaleX(0)}
@@ -65,7 +73,7 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 .hd .wrap{display:flex;align-items:center;gap:28px;height:78px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand svg{width:38px;height:38px}
-.brand span{font:italic 800 23px 'Open Sans',var(--lat)}
+.brand span{font:italic 800 23px var(--lat)}
 .brand span b{color:var(--g)}
 .nav{display:flex;gap:26px;margin-inline-start:auto}
 .nav a{text-decoration:none;color:var(--mute);font-size:15px;transition:color .3s}
@@ -78,7 +86,7 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 85% 40%,rgba(4,19,28,.96) 30%,rgba(4,19,28,.55) 70%,rgba(4,19,28,.2)),linear-gradient(180deg,transparent 70%,var(--bg));pointer-events:none}
 .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center;width:100%}
-.h1{font-size:clamp(40px,5.3vw,80px);font-weight:900;line-height:1.18}
+.h1{font-size:clamp(36px,4.7vw,70px);font-weight:900;line-height:1.2}
 .ln{display:block;overflow:hidden;padding-bottom:.1em}.li{display:inline-block;white-space:nowrap}
 .h1 .soft{color:transparent;-webkit-text-stroke:1.2px rgba(234,243,246,.55)}
 .lead{color:var(--mute);font-size:clamp(17px,1.5vw,19px);max-width:34em;margin:26px 0 36px}
@@ -87,7 +95,7 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 .meta span{display:inline-flex;align-items:center;gap:8px}
 .meta i{width:6px;height:6px;border-radius:50%;background:var(--t);box-shadow:0 0 12px var(--t)}
 .stage{position:relative;perspective:1600px}
-.screen{position:relative;border-radius:16px;background:#0c2433;padding:10px;border:1px solid #1d4a60;box-shadow:0 60px 120px -40px rgba(0,0,0,.9),0 0 0 1px rgba(216,178,92,.08);transform:rotateY(14deg) rotateX(6deg);transform-origin:left center}
+.screen{position:relative;border-radius:16px;background:#0c2433;padding:10px;border:1px solid #1d4a60;box-shadow:0 60px 120px -40px rgba(0,0,0,.9),0 0 0 1px rgba(216,178,92,.08);transform:rotateY(8deg) rotateX(3deg);transform-origin:left center}
 .screen .bar{display:flex;gap:6px;padding:4px 6px 10px}.screen .bar i{width:9px;height:9px;border-radius:50%;background:#1f4a5e}
 .screen img{border-radius:8px;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .phone{position:absolute;inset-inline-end:-5%;bottom:-14%;width:27%;border-radius:30px;padding:8px;background:#0b1f2b;border:1px solid #2a5870;box-shadow:0 40px 80px -20px rgba(0,0,0,.9)}
@@ -135,14 +143,23 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 
 /* screens */
 .scr{padding:120px 0;background:linear-gradient(180deg,var(--bg),var(--bg2) 30%,var(--bg2) 70%,var(--bg))}
-.scr-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:50px;align-items:start;margin-top:46px}
-.tabs{display:grid;gap:6px}
-.tab{all:unset;cursor:pointer;display:block;padding:18px 22px;border-radius:16px;border:1px solid transparent;transition:background .3s,border-color .3s}
-.tab b{display:block;font:800 19px var(--kufi)}
-.tab span{display:block;color:var(--mute);font-size:14.5px;margin-top:6px;max-height:0;overflow:hidden;transition:max-height .5s}
-.tab.on{background:var(--panel);border-color:var(--line)}
-.tab.on b{color:var(--g2)}
-.tab.on span{max-height:120px}
+.scr-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:40px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{all:unset;cursor:pointer;display:block;padding:10px 20px;border-radius:99px;border:1px solid var(--line);transition:background .3s,border-color .3s,color .3s}
+.tab b{display:block;font:700 16px var(--kufi)}
+.tab span{display:none}
+.tab.on{background:var(--g);border-color:var(--g)}
+.tab.on b{color:#1a1405}
+.cap-line{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px}
+.cap-line p{margin:0;color:#c9dbe2;font-size:16px}
+.zoom{all:unset;cursor:zoom-in;display:inline-flex;align-items:center;gap:8px;font:600 14px var(--body);color:var(--g2);border:1px solid var(--line);border-radius:99px;padding:8px 16px}
+.zoom svg{width:16px;height:16px}
+.view .pics{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:150;background:rgba(2,10,15,.94);display:none;overflow:auto;padding:70px 20px 30px}
+.lb.on{display:block}
+.lb img{max-width:1800px;width:100%;margin:0 auto;border-radius:10px;cursor:zoom-out}
+.lb-x{all:unset;position:fixed;top:16px;inset-inline-start:16px;width:44px;height:44px;border-radius:50%;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;cursor:pointer;font:600 22px var(--body);color:var(--ink)}
+.lb-t{position:fixed;top:24px;inset-inline-end:24px;color:var(--mute);font-size:14px}
 .tab:focus-visible{outline:2px solid var(--g2)}
 .view{position:relative;border-radius:18px;padding:10px;background:#0c2433;border:1px solid #1d4a60;box-shadow:0 50px 100px -40px rgba(0,0,0,.85)}
 .view .bar{display:flex;gap:6px;padding:4px 6px 10px}.view .bar i{width:9px;height:9px;border-radius:50%;background:#1f4a5e}
@@ -150,7 +167,7 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 .view .pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transform:scale(1.03);transition:opacity .7s,transform 1.2s}
 .view .pics img.on{opacity:1;transform:none}
 .note{font-size:13px;color:var(--mute);margin-top:14px}
-@media(max-width:900px){.scr-grid{grid-template-columns:minmax(0,1fr)}.tabs{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;scroll-snap-type:x mandatory}.tab{scroll-snap-align:start;padding:12px 16px}.tab span{display:none}}
+@media(max-width:900px){.tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.tab{scroll-snap-align:start;white-space:nowrap}}
 
 /* devices */
 .dev{padding:120px 0}
@@ -216,9 +233,43 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 .new li{margin:4px 0}
 @media(max-width:960px){.dl-box{grid-template-columns:minmax(0,1fr)}.specs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 
+/* video */
+.vid{padding:110px 0 60px}
+.vid-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px;align-items:center}
+.vid-frame{justify-self:center;width:min(340px,80vw);border-radius:34px;padding:9px;background:#0b1f2b;border:1px solid #2a5870;box-shadow:0 50px 100px -30px rgba(0,0,0,.9)}
+.vid-frame video{display:block;width:100%;aspect-ratio:9/16;border-radius:26px;background:#04131c;object-fit:cover}
+.ticks{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;color:#c9dbe2}
+.ticks li::before{content:"";flex:none;width:8px;height:8px;margin-top:11px;transform:rotate(45deg);background:var(--g)}
+@media(max-width:900px){.vid-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* devices: honest box */
+.devbox{margin-top:26px;border:1px solid var(--line);border-radius:18px;padding:20px 22px;background:var(--panel)}
+.devbox h3{font-size:17px;margin:0 0 10px;color:var(--g2)}
+.devbox ul{margin:0;padding:0 18px 0 0;color:#c9dbe2;font-size:15.5px;line-height:1.8}
+.devbox p{margin:12px 0 0;color:var(--mute);font-size:14.5px}
+.flow-cap{font:500 12px var(--body);color:var(--mute);margin-top:10px;text-align:center}
+
+/* who we are */
+.who{padding:120px 0 40px}
+.who-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:50px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.who-name{font:900 clamp(40px,5.4vw,76px)/1.1 var(--kufi);margin:0}
+.who-name span{color:var(--g)}
+.loc{display:inline-flex;align-items:center;gap:10px;margin-top:20px;border:1px solid var(--line);border-radius:99px;padding:8px 18px;color:#c9dbe2;font-size:15px}
+.loc svg{width:18px;height:18px;color:var(--g)}
+.who p{margin:0;color:#c9dbe2;font-size:clamp(17px,1.5vw,19px);line-height:1.9}
+@media(max-width:900px){.who-box{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+/* lite mode: weak PCs and phones — no scroll-jacking, no ambient loops */
+.lite .hero canvas,.lite .mani canvas{display:none}
+.lite .badge svg.ring{animation:none}
+.lite .jour .track-v{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.lite .card{scroll-snap-align:center}
+.lite .mani .w{opacity:1}
+
 /* footer */
 .ft{padding:60px 0 30px;border-top:1px solid #0f2c3a;overflow:hidden}
-.big{font:italic 800 clamp(80px,19vw,300px)/.9 'Open Sans',var(--lat);color:transparent;-webkit-text-stroke:1px #1a4558;text-align:center;direction:ltr;letter-spacing:-2px;white-space:nowrap}
+.big{font:italic 800 clamp(80px,19vw,300px)/.9 var(--lat);color:transparent;-webkit-text-stroke:1px #1a4558;text-align:center;direction:ltr;letter-spacing:-2px;white-space:nowrap}
 .big span{display:inline-block}
 .ft-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--mute);font-size:14px;margin-top:30px}
 #wa[hidden]{display:none}
@@ -252,7 +303,7 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 
 <header class="hd" id="hd"><div class="wrap">
   <a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
-  <nav class="nav"><a href="#journey">رحلة العينة</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#caps">المزايا</a><a href="#download">التنزيل</a></nav>
+  <nav class="nav"><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#caps">المزايا</a><a href="#who">منو إحنا</a><a href="#download">التنزيل</a></nav>
   <a class="btn gold mag" href="#download">تنزيل النظام</a>
 </div></header>
 
@@ -262,11 +313,11 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
   <div class="wrap">
     <div>
       <div class="eyb">نظام إدارة المختبرات الطبية</div>
-      <h1 class="h1"><span class="ln"><span class="li">مختبرك كلّه،</span></span><span class="ln"><span class="li">بنظام واحد</span></span><span class="ln"><span class="li soft">يليق بيه.</span></span></h1>
-      <p class="lead">من لحظة استقبال المريض لحد ما توصل النتيجة لموبايله. LabNova يربط أجهزة التحليل، ويطلع التقرير بشعار مختبرك، ويرتّب الفلوس والأطباء، وكل هذا على حاسبة مختبرك وبياناتك تبقى عندك.</p>
+      <h1 class="h1"><span class="ln"><span class="li">النتيجة تنكتب</span></span><span class="ln"><span class="li">وحدها، وتوصل</span></span><span class="ln"><span class="li" style="color:var(--g2)">لموبايل المريض.</span></span></h1>
+      <p class="lead">جهاز التحليل يرسل النتيجة لـ LabNova بدل ما أحد يكتبها بيده. إنت تراجعها وتعتمدها، والمريض يستلم تقريره بشعار مختبرك على الواتساب. وبنفس النظام: الاستقبال والصندوق والأطباء، وبياناتك تبقى على حاسبة مختبرك.</p>
       <div class="cta">
         <a class="btn gold mag" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>تنزيل LabNova <span class="lat">1.3.0</span></a>
-        <a class="btn line mag" href="#screens">شوف الشاشات</a>
+        <a class="btn line mag" href="#video">شوفه بـ 35 ثانية</a>
       </div>
       <div class="meta"><span><i></i>Windows 10 و 11</span><span><i></i>تجربة مجانية 14 يوم</span><span><i></i>عربي بالكامل</span></div>
     </div>
@@ -282,6 +333,21 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 </section>
 
 <div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div>
+
+<section class="vid" id="video">
+  <div class="wrap vid-grid">
+    <div>
+      <div class="eyb">فيديو تعريفي، 35 ثانية</div>
+      <h2 class="h2">شوف شلون يشتغل، قبل لا تنزّله.</h2>
+      <ul class="ticks">
+        <li>تسجيل المريض والفحوصات والقبض بنفس الشاشة.</li>
+        <li>النتائج تجي من الجهاز، والقيم غير الطبيعية تتلوّن وحدها.</li>
+        <li>التقرير بشعار مختبرك، ينطبع أو يوصل على الواتساب.</li>
+      </ul>
+    </div>
+    <div class="vid-frame"><video src="media/labnova-promo.mp4" poster="media/promo-poster.jpg" controls playsinline preload="none" aria-label="فيديو تعريفي بنظام LabNova"></video></div>
+  </div>
+</section>
 
 <section class="mani">
   <canvas id="astm2" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;opacity:.35"></canvas>
@@ -306,7 +372,8 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
     <h2 class="h2">شاشات تشتغل، مو صور دعاية.</h2>
     <div class="scr-grid">
       <div class="tabs" id="tabs" role="tablist"></div>
-      <div><div class="view"><div class="bar"><i></i><i></i><i></i></div><div class="pics" id="pics"></div></div>
+      <div><div class="view"><div class="bar"><i></i><i></i><i></i></div><div class="pics" id="pics" role="button" tabindex="0" aria-label="تكبير اللقطة"></div></div>
+      <div class="cap-line"><p id="scap"></p><button type="button" class="zoom" id="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>كبّر اللقطة</button></div>
       <p class="note">اللقطات من مختبر تجريبي، والأسماء والأرقام بيها للتجربة.</p></div>
     </div>
   </div>
@@ -317,10 +384,19 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
     <div>
       <div class="eyb">ربط أجهزة التحليل</div>
       <h2 class="h2">الجهاز يرسل، والنتيجة تنكتب وحدها.</h2>
-      <p class="lead">يستلم LabNova النتائج من أجهزة CBC والكيمياء والهرمونات ويحطها بزيارة المريض حسب رقم العينة، وتبقى تنتظر مراجعتك واعتمادك. ويرسل للجهاز الفحوصات المطلوبة لكل عينة إذا الجهاز يسأل عنها.</p>
+      <p class="lead">يستلم LabNova النتائج من جهاز التحليل ويحطها بزيارة المريض حسب رقم العينة، وتبقى تنتظر مراجعتك واعتمادك. ويرسل للجهاز الفحوصات المطلوبة لكل عينة إذا الجهاز يسأل عنها.</p>
       <div class="chips"><span><span class="lat">ASTM</span>E1381 / E1394</span><span><span class="lat">HL7</span>v2 / MLLP</span><span><span class="lat">TCP/IP</span>بالشبكة</span><span><span class="lat">RS-232</span>بالكيبل التسلسلي</span></div>
+      <div class="devbox">
+        <h3>شنو الجهاز اللي يشتغل وياه؟</h3>
+        <ul>
+          <li>أي جهاز يرسل نتائجه بـ <span dir="ltr">ASTM</span> أو <span dir="ltr">HL7</span>، بالشبكة أو بكيبل <span dir="ltr">COM</span>.</li>
+          <li>بالنظام رموز جاهزة لفحوصات الدم والكيمياء الشائعة، وأي رمز ثاني تربطه بيدك مرة وحدة.</li>
+          <li>كل رسالة توصل من الجهاز تنحفظ بسجل خام، حتى تتأكد إن الربط شغال.</li>
+        </ul>
+        <p>قبل لا تعتمد عليه: افتح دليل جهازك بقسم <span dir="ltr">LIS / Host Interface</span> وتأكد إنه يدعم <span dir="ltr">ASTM</span> أو <span dir="ltr">HL7</span>.</p>
+      </div>
     </div>
-    <div class="flow" id="flow" aria-label="مثال على رسالة من جهاز التحليل تتحول لنتيجة"></div>
+    <div><div class="flow" id="flow" aria-label="مثال على رسالة من جهاز التحليل تتحول لنتيجة"></div><div class="flow-cap">مثال توضيحي لرسالة ASTM من جهاز دم</div></div>
   </div>
 </section>
 
@@ -340,6 +416,19 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
       <div><h3>على حاسبة مختبرك</h3><p>النظام والبيانات على حاسبة الخادم بالمختبر، وباقي الحاسبات تفتحه من الشبكة الداخلية.</p></div>
       <div><h3>رابط آمن للأطباء</h3><p>الطبيب يشوف نتائج مرضاه بس، من موبايله ومن برّا المختبر.</p></div>
       <div><h3>كل شي مسجّل</h3><p>سجل تدقيق لكل تعديل، والتحقق بخطوتين، ونسخ احتياطي لقرص ثاني.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <div class="eyb">منو إحنا</div>
+    <div class="who-box">
+      <div>
+        <h2 class="who-name">الذهبي <span>جروب</span></h2>
+        <div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>سكاريا، تركيا</div>
+      </div>
+      <p>LabNova نظام من تطوير الذهبي جروب، ومقرّنا بمدينة سكاريا بتركيا. نبنيه بالعربي من الأساس، على طريقة شغل المختبرات بالعراق: الاستقبال والقبض، والأجهزة، والتقرير اللي يوصل للمريض، والطبيب اللي يريد نتائج مرضاه.</p>
     </div>
   </div>
 </section>
@@ -381,9 +470,10 @@ html.sx-js .cur{display:grid;position:fixed;inset:0;z-index:100;background:#020b
 
 <footer class="ft">
   <div class="big" id="big" aria-hidden="true">LABNOVA</div>
-  <div class="wrap ft-row"><span>LabNova — نظام إدارة المختبرات الطبية</span><span dir="ltr">© 2026 LabNova · v1.3.0</span></div>
+  <div class="wrap ft-row"><span>LabNova — نظام إدارة المختبرات الطبية</span><span>© 2026 الذهبي جروب · سكاريا، تركيا · <span dir="ltr">LabNova v1.3.0</span></span></div>
 </footer>
 <div class="ring" id="ring" aria-hidden="true"></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="اللقطة بالحجم الكامل"><button type="button" class="lb-x" id="lbx" aria-label="إغلاق">×</button><span class="lb-t" id="lbt"></span><img id="lbi" alt=""></div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
@@ -442,7 +532,15 @@ const SC = [
 $('#tabs').innerHTML = SC.map((s, i) => `<button class="tab${i ? '' : ' on'}" role="tab" aria-selected="${!i}" data-i="${i}"><b>${s[1]}</b><span>${s[2]}</span></button>`).join('');
 $('#pics').innerHTML = SC.map((s, i) => `<img class="${i ? '' : 'on'}" src="img/${s[0]}.webp" alt="${s[1]} — ${s[2]}" loading="${i ? 'lazy' : 'eager'}" width="1800" height="1125">`).join('');
 let cur = 0, auto;
-const show = i => { cur = i; document.querySelectorAll('.tab').forEach((t, k) => { t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i); }); document.querySelectorAll('#pics img').forEach((p, k) => p.classList.toggle('on', k === i)); };
+const show = i => { cur = i; document.querySelectorAll('.tab').forEach((t, k) => { t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i); }); document.querySelectorAll('#pics img').forEach((p, k) => p.classList.toggle('on', k === i)); $('#scap').textContent = SC[i][2]; };
+show(0);
+const lb = $('#lb');
+const openLb = () => { clearInterval(auto); $('#lbi').src = 'img/' + SC[cur][0] + '.webp'; $('#lbi').alt = SC[cur][1]; $('#lbt').textContent = SC[cur][1]; lb.classList.add('on'); lb.scrollTop = 0; document.body.style.overflow = 'hidden'; if (window.__lenis) window.__lenis.stop(); $('#lbx').focus(); };
+const closeLb = () => { lb.classList.remove('on'); document.body.style.overflow = ''; if (window.__lenis) window.__lenis.start(); $('#zoom').focus(); };
+$('#pics').addEventListener('click', openLb); $('#zoom').addEventListener('click', openLb);
+$('#pics').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(); } });
+$('#lbx').addEventListener('click', closeLb); $('#lbi').addEventListener('click', closeLb);
+addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('on')) closeLb(); });
 $('#tabs').addEventListener('click', e => { const t = e.target.closest('.tab'); if (t) { clearInterval(auto); show(+t.dataset.i); } });
 $('#tabs').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); clearInterval(auto); const n = (cur + (e.key === 'ArrowLeft' ? 1 : -1) + SC.length) % SC.length; show(n); document.querySelectorAll('.tab')[n].focus(); } });
 
@@ -464,25 +562,36 @@ const CAP = [
 $('#capg').innerHTML = CAP.map(c => `<div class="cap">${ic(c[2])}<h3>${c[0]}</h3><p>${c[1]}</p></div>`).join('');
 
 /* ASTM backdrop: raw analyzer lines drifting, one turns gold when it is matched */
-const REC = ['H|\\^&|||Sysmex^XN-350|||||||P|1394-97', 'P|1||2026-00021||KARIM^AHMED', 'O|1|2026-00021||^^^WBC\\^^^HGB\\^^^PLT|R', 'R|1|^^^WBC|7.2|10^3/uL||N||F', 'R|2|^^^HGB|14.1|g/dL||N||F',
-  'R|3|^^^PLT|245|10^3/uL||N||F', 'R|4|^^^RBC|4.90|10^6/uL||N||F', 'L|1|N', 'MSH|^~\\&|BS-240|LAB|LabNova|LIS|||ORU^R01|2.5.1', 'OBX|1|NM|GLU^Glucose||95|mg/dL|70-100|N|||F',
+const REC = ['H|\\^&|||HEMA^ANALYZER|||||||P|1394-97', 'P|1||2026-00021||KARIM^AHMED', 'O|1|2026-00021||^^^WBC\\^^^HGB\\^^^PLT|R', 'R|1|^^^WBC|7.2|10^3/uL||N||F', 'R|2|^^^HGB|14.1|g/dL||N||F',
+  'R|3|^^^PLT|245|10^3/uL||N||F', 'R|4|^^^RBC|4.90|10^6/uL||N||F', 'L|1|N', 'MSH|^~\\&|CHEM|LAB|LabNova|LIS|||ORU^R01|2.5.1', 'OBX|1|NM|GLU^Glucose||95|mg/dL|70-100|N|||F',
   'OBX|2|NM|UREA^Urea||31|mg/dL|15-45|N|||F', 'OBX|3|NM|CREA^Creatinine||0.9|mg/dL|0.6-1.2|N|||F', 'Q|1|^2026-00022||^^^ALL||||||||O', '<STX>1R|1|^^^TSH|2.41|uIU/mL||N||F<ETX>A7'];
 const lanes = (cv, dense) => {
   const x = cv.getContext('2d'); let L = [], W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2);
   const size = () => { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
     L = []; for (let y = 30; y < H; y += dense) L.push({ y, o: Math.random() * 2000, v: .15 + Math.random() * .35, t: REC[(Math.random() * REC.length) | 0], hot: 0 }); };
   const ro = new ResizeObserver(size); ro.observe(cv); size();
-  return () => { x.clearRect(0, 0, W, H); x.font = '500 13px "IBM Plex Mono", monospace';
+  return () => { x.clearRect(0, 0, W, H); x.font = '500 13px ui-monospace, Consolas, monospace';
     for (const l of L) { l.o += l.v; if (Math.random() < .0008) l.hot = 1; l.hot = Math.max(0, l.hot - .006);
       const s = (l.t + '      ').repeat(6), w = x.measureText(l.t + '      ').width, off = -(l.o % w);
       x.fillStyle = l.hot ? `rgba(243,220,154,${.25 + l.hot * .6})` : 'rgba(110,160,180,.22)'; x.fillText(s, off, l.y); } };
 };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const d1 = lanes($('#astm'), 34), d2 = lanes($('#astm2'), 40);
-if (reduce) { d1(); d2(); } else { const loop = () => { d1(); d2(); requestAnimationFrame(loop); }; loop(); }
+const lite = document.documentElement.classList.contains('lite');
+const curtain = document.documentElement.classList.contains('sx-js');
+if (!lite) {
+  const cvs = [[$('#astm'), 34], [$('#astm2'), 40]].map(([c, d]) => ({ c, draw: lanes(c, d), vis: true }));
+  if (reduce) cvs.forEach(v => v.draw());
+  else {
+    const io = new IntersectionObserver(es => es.forEach(e => { cvs.find(v => v.c === e.target).vis = e.isIntersecting; }));
+    cvs.forEach(v => io.observe(v.c));
+    let last = 0;
+    const loop = t => { if (t - last > 33) { last = t; cvs.forEach(v => { if (v.vis && !document.hidden) v.draw(); }); } requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+}
 
 /* device flow: frames stream in, then become a result */
-const FL = [['H|\\^&|||', 'Sysmex^XN-350'], ['P|1||', '2026-00021'], ['O|1|2026-00021||', '^^^WBC\\^^^HGB\\^^^PLT'], ['R|1|^^^WBC|', '7.2|10^3/uL||N'], ['R|2|^^^HGB|', '14.1|g/dL||N'], ['R|3|^^^PLT|', '245|10^3/uL||N'], ['L|1|', 'N']];
+const FL = [['H|\\^&|||', 'HEMA^ANALYZER'], ['P|1||', '2026-00021'], ['O|1|2026-00021||', '^^^WBC\\^^^HGB\\^^^PLT'], ['R|1|^^^WBC|', '7.2|10^3/uL||N'], ['R|2|^^^HGB|', '14.1|g/dL||N'], ['R|3|^^^PLT|', '245|10^3/uL||N'], ['L|1|', 'N']];
 const OUT = ['زيارة 2026-00021 — أُدخلت 3 نتائج', 'بانتظار الاعتماد'];
 const flow = $('#flow');
 const runFlow = () => {
@@ -500,7 +609,7 @@ const runFlow = () => {
 };
 
 /* ---- motion ---- */
-const fine = matchMedia('(pointer:fine)').matches;
+const fine = matchMedia('(pointer:fine)').matches && !lite;
 const header = $('#hd');
 addEventListener('scroll', () => header.classList.toggle('solid', scrollY > 40), { passive: true });
 
@@ -509,8 +618,8 @@ if (reduce || !window.gsap || !window.ScrollTrigger) {
 } else {
   gsap.registerPlugin(ScrollTrigger, SplitText);
   let lenis = null;
-  if (window.Lenis) {
-    lenis = new Lenis({ lerp: .085 });
+  if (window.Lenis && !lite) {
+    lenis = new Lenis({ lerp: .085 }); window.__lenis = lenis;
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
   }
@@ -521,30 +630,30 @@ if (reduce || !window.gsap || !window.ScrollTrigger) {
 
   /* intro */
   const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
-  intro.from('.cur-mark', { scale: .6, opacity: 0, rotate: -40, duration: .8 })
-    .from('.cur-word', { yPercent: 80, opacity: 0, duration: .7 }, '-=.45')
-    .to('.cur-bar i', { scaleX: 1, duration: .9, ease: 'power2.inOut' }, '-=.2')
-    .to('.cur', { yPercent: -100, duration: 1, ease: 'expo.inOut' }, '+=.1')
-    .add(() => document.documentElement.classList.remove('sx-js'))
-    .fromTo('.hero .li', { yPercent: 120 }, { yPercent: 0, duration: 1.1, stagger: .12, ease: 'expo.out' }, '-=.55')
-    .from('.hero .eyb, .lead, .hero .cta, .meta', { y: 24, opacity: 0, duration: .8, stagger: .1 }, '-=.8')
-    .fromTo('#scr', { opacity: 0, y: 60, rotateY: 26 }, { opacity: 1, y: 0, rotateY: 14, duration: 1.4, ease: 'expo.out' }, '-=1.1')
-    .fromTo('#ph', { opacity: 0, y: 90 }, { opacity: 1, y: 0, duration: 1.2, ease: 'expo.out' }, '-=1')
-    .from('.badge', { scale: 0, opacity: 0, duration: .9, ease: 'back.out(1.6)' }, '-=.9');
+  if (curtain) intro.from('.cur-mark', { scale: .7, opacity: 0, rotate: -30, duration: .4 })
+    .from('.cur-word', { yPercent: 80, opacity: 0, duration: .35 }, '-=.25')
+    .to('.cur-bar i', { scaleX: 1, duration: .35, ease: 'power2.inOut' }, '-=.1')
+    .to('.cur', { yPercent: -100, duration: .55, ease: 'expo.inOut' })
+    .add(() => document.documentElement.classList.remove('sx-js'));
+  intro.fromTo('.hero .li', { yPercent: 120 }, { yPercent: 0, duration: .9, stagger: .1, ease: 'expo.out' }, curtain ? '-=.35' : 0)
+    .from('.hero .eyb, .lead, .hero .cta, .meta', { y: 20, opacity: 0, duration: .6, stagger: .08 }, '-=.7')
+    .fromTo('#scr', { opacity: 0, y: 50, rotateY: 18 }, { opacity: 1, y: 0, rotateY: 8, duration: 1.1, ease: 'expo.out' }, '-=.9')
+    .fromTo('#ph', { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 1, ease: 'expo.out' }, '-=.85')
+    .from('.badge', { scale: 0, opacity: 0, duration: .7, ease: 'back.out(1.6)' }, '-=.8');
 
   /* hero screen straightens as you scroll */
   gsap.to('#scr', { rotateY: 0, rotateX: 0, scale: 1.04, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   gsap.to('#ph', { yPercent: -30, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-  gsap.to('#ph', { y: '+=10', duration: 3, yoyo: true, repeat: -1, ease: 'sine.inOut' });
+  if (!lite) gsap.to('#ph', { y: '+=10', duration: 3, yoyo: true, repeat: -1, ease: 'sine.inOut' });
 
   /* marquee: drifts, leans with scroll speed */
   const mq = gsap.to('#mq', { xPercent: 50, duration: 40, ease: 'none', repeat: -1 });
-  const skew = gsap.quickTo('#mq', 'skewX', { duration: .4 });
-  ScrollTrigger.create({ onUpdate: s => { const v = s.getVelocity(); skew(gsap.utils.clamp(-10, 10, v / -200)); mq.timeScale(1 + Math.min(Math.abs(v) / 400, 4)); } });
+  if (!lite) { const skew = gsap.quickTo('#mq', 'skewX', { duration: .4 });
+    ScrollTrigger.create({ onUpdate: s => { const v = s.getVelocity(); skew(gsap.utils.clamp(-10, 10, v / -200)); mq.timeScale(1 + Math.min(Math.abs(v) / 400, 4)); } }); }
 
   /* manifesto: words light up */
   const sp = new SplitText('#man', { type: 'words', wordsClass: 'w' });
-  gsap.to(sp.words, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: '.mani', start: 'top 70%', end: 'bottom 60%', scrub: true } });
+  if (!lite) gsap.to(sp.words, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: '.mani', start: 'top 70%', end: 'bottom 60%', scrub: true } });
 
   /* section titles */
   document.querySelectorAll('.h2').forEach(h => {
@@ -552,25 +661,25 @@ if (reduce || !window.gsap || !window.ScrollTrigger) {
     const s = new SplitText(h, { type: 'lines', mask: 'lines' });
     gsap.from(s.lines, { yPercent: 110, duration: 1, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 85%' } });
   });
-  gsap.utils.toArray('.cap, .fr div, .steps li, .chips span').forEach(el => gsap.from(el, { y: 40, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
+  gsap.utils.toArray('.cap, .fr div, .steps li, .chips span, .ticks li, .who-box > *, .devbox').forEach(el => gsap.from(el, { y: 40, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
   gsap.from('.view', { y: 80, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.view', start: 'top 85%' } });
   gsap.from('.dl-box', { y: 80, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.dl-box', start: 'top 85%' } });
 
   /* journey: pinned sideways track on wide screens */
   const mm = gsap.matchMedia();
-  mm.add('(min-width: 901px)', () => {
+  mm.add(lite ? '(min-width: 99999px)' : '(min-width: 901px)', () => {
     const track = $('#track'), dist = () => track.scrollWidth - innerWidth + 64;
     const tl = gsap.timeline({ scrollTrigger: { trigger: '#journey', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true,
       onUpdate: s => { $('#jc').textContent = String(Math.min(6, 1 + Math.floor(s.progress * 6.4))).padStart(2, '0'); } } });
     tl.to(track, { x: () => dist(), ease: 'none' }, 0).to('#jp', { scaleX: 1, ease: 'none' }, 0).to('#ghost', { xPercent: -30, ease: 'none' }, 0);
   });
-  mm.add('(max-width: 900px)', () => {
+  mm.add(lite ? '(min-width: 0px)' : '(max-width: 900px)', () => {
     const tv = $('#tv'); const f = () => { const p = Math.abs(tv.scrollLeft) / Math.max(1, tv.scrollWidth - tv.clientWidth); $('#jp').style.transform = `scaleX(${p})`; $('#jc').textContent = String(Math.min(6, 1 + Math.floor(p * 6.4))).padStart(2, '0'); };
     tv.addEventListener('scroll', f, { passive: true }); return () => tv.removeEventListener('scroll', f);
   });
 
   /* screens auto-advance while in view */
-  ScrollTrigger.create({ trigger: '#screens', start: 'top 60%', end: 'bottom 30%', onToggle: s => { clearInterval(auto); if (s.isActive) auto = setInterval(() => show((cur + 1) % SC.length), 4200); } });
+  ScrollTrigger.create({ trigger: '#screens', start: 'top 60%', end: 'bottom 30%', onToggle: s => { clearInterval(auto); if (s.isActive && !lb.classList.contains('on')) auto = setInterval(() => show((cur + 1) % SC.length), 6000); } });
 
   /* footer wordmark */
   const big = $('#big'); big.innerHTML = [...'LABNOVA'].map(c => `<span>${c}</span>`).join('');
