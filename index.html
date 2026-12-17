@@ -129,6 +129,7 @@ section{position:relative}
 .phone::before{content:"";position:absolute;top:17px;left:50%;width:70px;height:20px;margin-left:-35px;border-radius:20px;background:#0b1c29;z-index:1}
 .sent{left:15%;bottom:-4%;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px var(--line2),var(--sh2);font:600 13.5px var(--body);color:#128043}
 .sent svg{width:17px;height:17px}
+@media(max-width:1200px){.toast{right:1%}.phone{left:1%}.sent{left:17%}}
 @media(max-width:900px){.stage{margin-top:56px}.toast{top:-34px;right:4%;padding:9px 12px}.toast .ic{width:30px;height:30px}.toast b{font-size:13px}.phone{width:118px;border-radius:24px;padding:5px;left:-2%;bottom:-14%}.phone img{border-radius:20px}.phone::before{display:none}.sent{display:none}.win{padding:6px;border-radius:14px}.win-bar{display:none}.win img{border-radius:9px}}
 
 /* logo strip */
@@ -176,6 +177,7 @@ section{position:relative}
 .t-cash,.t-doc,.t-aud{grid-column:span 2}
 .tnote{grid-column:1/-1;text-align:center;font-size:13px;color:var(--mute);margin-top:4px}
 @media(max-width:1000px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t-rep,.t-qc,.t-wa{grid-column:1/-1;grid-row:auto}.t-cash,.t-doc,.t-aud{grid-column:span 1}}
+@media(max-width:480px){.rep .row{grid-template-columns:minmax(0,1.6fr) 48px minmax(0,.6fr) 22px;gap:6px;padding:8px 2px}.rep .row .t b{white-space:normal;font-size:13px;line-height:1.45}.rep .row .t small{font-size:10px}.tile .rep{padding:16px 12px 12px}.term .flow{font-size:11.5px;padding:18px 14px}.tile .rep-pt{display:none}}
 @media(max-width:640px){.bento{grid-template-columns:minmax(0,1fr)}.t-cash,.t-doc,.t-aud{grid-column:1/-1}.tile{padding:24px;border-radius:22px}}
 
 /* report card (inside bento) */
@@ -344,7 +346,7 @@ section{position:relative}
 .specs b{color:#fff;font-weight:600}
 .hash{display:flex;gap:10px;align-items:center;border-radius:14px;padding:11px 12px;margin-top:26px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
 .hash code{font:11.5px/1.5 var(--mono);color:#9fc3d0;direction:ltr;overflow-wrap:anywhere;flex:1}
-.hash button{all:unset;cursor:pointer;font:600 13px var(--body);color:#fff;background:rgba(255,255,255,.1);border-radius:9px;padding:5px 13px;white-space:nowrap}
+.hash button{all:unset;cursor:pointer;font:600 14px var(--body);color:#fff;background:rgba(255,255,255,.1);border-radius:10px;padding:10px 16px;min-height:24px;white-space:nowrap}
 .dl .note{color:#7f98a6}
 .new{margin-top:26px}
 .new h3{font-size:16px;color:#fff;margin-bottom:8px}
