@@ -2,5 +2,5 @@
 
 صفحة تعريف وتنزيل LabNova.
 
-- الموقع: https://alzahaby21.github.io/labnova/
+- الموقع: https://labnovaiq.com/
 - التنزيل: صفحة [Releases](https://github.com/alzahaby21/labnova/releases/latest)
