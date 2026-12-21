@@ -392,14 +392,18 @@ section{position:relative}
 .faq .a{color:var(--ink2);font-size:17px;line-height:1.9;padding:0 0 22px;max-width:44em}
 .faq .a a{color:var(--teal2);font-weight:600}
 /* footer */
-.ft-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px;padding:40px 0 30px;border-top:1px solid var(--line);margin-top:-10px}
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px;padding-top:40px;padding-bottom:30px;border-top:1px solid var(--line);margin-top:-10px}
 .ft-grid h4{margin:0 0 14px;font:600 13px var(--disp);color:var(--mute);letter-spacing:.3px}
 .ft-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .ft-grid a{color:var(--ink2);text-decoration:none;font-size:15px}.ft-grid a:hover{color:var(--teal2)}
 .ft-brand p{margin:12px 0 0;color:var(--mute);font-size:15px;line-height:1.8;max-width:26em}
 .ft-brand .brand{font-size:20px}
 .ft-mail{display:inline-flex;align-items:center;gap:8px;direction:ltr;font:500 15px var(--mono)!important;color:var(--teal2)!important}
-@media(max-width:860px){.ft-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft-brand{grid-column:1/-1}}
+@media(max-width:860px){.ft-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 20px}.ft-brand{grid-column:1/-1}}
+@media(max-width:560px){.ft-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 16px;padding-top:32px}.ft-grid>div:nth-child(3){grid-column:1/-1;order:3}.ft-grid>div:nth-child(4){order:2}
+.ft-grid ul{gap:4px}.ft-grid a{display:inline-flex;align-items:center;min-height:40px;font-size:16px}
+.ft-mail{font-size:15px!important;word-break:break-all}
+.ft .ft-row{flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:13px}}
 .ft-row{border-top:1px solid var(--line);padding-top:18px}
 /* phones: the installer is for Windows, so offer to send the link instead */
 .mob-note{display:none;margin-top:14px;font-size:14px;color:var(--mute)}
