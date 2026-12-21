@@ -205,6 +205,13 @@ section{position:relative}
 .src{font:600 10px var(--mono);color:var(--teal2);background:var(--mint);border-radius:5px;padding:1px 6px;opacity:0;transition:opacity .4s}
 .src.on{opacity:1}
 
+/* report card: same identity as the printed report (navy band, gold line) */
+.rep{padding-top:0}.rep::before{display:none}
+.rep-h{margin:0 -20px 10px;padding:14px 20px 13px;border-bottom:3px solid #b98f3e;background:radial-gradient(120% 140% at 0 0,#16405a 0,#0b2233 60%)}
+.rep-lab svg{width:34px;height:34px;background:#fff;border-radius:9px;padding:3px;box-sizing:border-box}
+.rep-lab b{color:#fff}.rep-lab small{color:#d8b56a}
+.rep-pt{color:#a9c0cf}.rep-pt b{color:#fff}
+
 /* QC chart */
 .qc svg{width:100%;height:auto;overflow:visible}
 .qc .gl{stroke:#e3eaee;stroke-width:1}.qc .gl.d{stroke-dasharray:4 5}.qc .gl.m{stroke:#b9d9d4}
@@ -739,7 +746,7 @@ once($('#cash'), el => el.querySelectorAll('[data-n]').forEach(b => cnt(b, +b.da
 
 /* screens */
 const SC = [
-  ['report', 'التقرير', 'تقرير المريض بشعار المختبر، جاهز للطباعة والـPDF والواتساب.'],
+  ['report', 'التقرير', 'تقرير بهوية مختبرك: ملخص بأول صفحة يبين النتائج اللي تحتاج انتباه، وباركود لكل مراجع، وجاهز للطباعة والـPDF والواتساب.'],
   ['dashboard', 'لوحة التحكم', 'زيارات اليوم والمقبوضات والربح والفحوصات الأكثر طلباً، بنظرة وحدة.'],
   ['results', 'إدخال النتائج', 'كل فحص بحدوده الطبيعية، والقيمة غير الطبيعية تتلوّن وحدها.'],
   ['finance', 'التقارير المالية', 'الإيراد والكلفة والربح لكل فحص ولكل طبيب محيل.'],
@@ -747,7 +754,7 @@ const SC = [
   ['sendouts', 'العينات الخارجية', 'متابعة الفحوصات المرسلة للمختبرات المرجعية لحد ما ترجع.']
 ];
 $('#tabs').innerHTML = SC.map((s, i) => `<button class="tab" role="tab" data-i="${i}">${s[1]}</button>`).join('');
-$('#pics').innerHTML = SC.map((s, i) => `<img src="img/${s[0]}.webp" alt="${s[1]} — ${s[2]}" loading="lazy" width="1800" height="1125">`).join('');
+$('#pics').innerHTML = SC.map((s, i) => `<img src="img/${s[0]}.webp?v=152" alt="${s[1]} — ${s[2]}" loading="lazy" width="1800" height="1125">`).join('');
 let cur = 0, auto = null, touched = false;
 const show = i => { cur = i; $$('.tab').forEach((t, k) => { t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i); }); $$('#pics img').forEach((p, k) => p.classList.toggle('on', k === i)); $('#scap').textContent = SC[i][2]; };
 show(0);
@@ -755,7 +762,7 @@ const stop = () => { clearInterval(auto); auto = null; };
 $('#tabs').addEventListener('click', e => { const t = e.target.closest('.tab'); if (t) { touched = true; stop(); show(+t.dataset.i); } });
 $('#tabs').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); touched = true; stop(); const n = (cur + (e.key === 'ArrowLeft' ? 1 : -1) + SC.length) % SC.length; show(n); $$('.tab')[n].focus(); } });
 const lb = $('#lb');
-const openLb = () => { touched = true; stop(); $('#lbi').src = 'img/' + SC[cur][0] + '.webp'; $('#lbi').alt = SC[cur][1]; $('#lbt').textContent = SC[cur][1]; lb.classList.add('on'); lb.scrollTop = 0; document.body.style.overflow = 'hidden'; lenis && lenis.stop(); $('#lbx').focus(); };
+const openLb = () => { touched = true; stop(); $('#lbi').src = 'img/' + SC[cur][0] + '.webp?v=152'; $('#lbi').alt = SC[cur][1]; $('#lbt').textContent = SC[cur][1]; lb.classList.add('on'); lb.scrollTop = 0; document.body.style.overflow = 'hidden'; lenis && lenis.stop(); $('#lbx').focus(); };
 const closeLb = () => { lb.classList.remove('on'); document.body.style.overflow = ''; lenis && lenis.start(); $('#zoom').focus(); };
 $('#pics').addEventListener('click', openLb); $('#zoom').addEventListener('click', openLb);
 $('#pics').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(); } });
