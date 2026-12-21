@@ -12,7 +12,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="LabNova — نظام إدارة المختبرات الطبية">
 <meta property="og:description" content="جهاز التحليل يرسل النتيجة، والنظام يكتبها، والمريض يستلمها على الواتساب. نظام مختبرات عربي من الذهبي جروب، جرّبه مجاناً 14 يوم.">
-<meta property="og:image" content="https://labnovaiq.com/img/og.jpg">
+<meta property="og:image" content="https://labnovaiq.com/img/og.jpg?v=152">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://labnovaiq.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://labnovaiq.com/">
@@ -50,7 +52,7 @@ h1,h2,h3{font-family:var(--disp);margin:0;font-weight:700;line-height:1.2}
 .sub{color:var(--mute);font-size:clamp(17px,1.5vw,20px);line-height:1.75;max-width:36em;margin:20px 0 0;text-wrap:pretty}
 .center{text-align:center}.center .sub{margin-inline:auto}
 section{position:relative}
-.sec{padding:140px 0}
+.sec{padding:112px 0}
 
 /* buttons */
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:999px;font:600 16px var(--disp);text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .25s;white-space:nowrap}
@@ -141,8 +143,8 @@ section{position:relative}
 .logos em{font:500 14px var(--body);font-style:normal;color:#9aabb7;display:block;text-align:center;letter-spacing:0;direction:rtl}
 
 /* story: sticky stage while steps scroll */
-.story-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;margin-top:40px}
-.step{min-height:78vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
+.story-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;margin-top:8px;padding-bottom:6vh}
+.step{min-height:52vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
 .step.on{opacity:1}
 .step .n{font:500 14px var(--mono);color:var(--teal2);display:flex;align-items:center;gap:12px}
 .step .n::after{content:"";height:1px;width:46px;background:var(--line)}
@@ -151,7 +153,7 @@ section{position:relative}
 .step .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .step .tags span{font:500 13px var(--body);color:var(--ink2);background:#fff;border-radius:999px;padding:4px 14px;box-shadow:inset 0 0 0 1px var(--line)}
 .step-img{display:none}
-.sstage{position:sticky;top:calc(50vh - 260px);height:520px;display:flex;align-items:center}
+.sstage{position:sticky;top:calc(50vh - 230px);height:520px;display:flex;align-items:center}
 .sframe{position:relative;width:100%;border-radius:20px;background:#fff;padding:9px;box-shadow:0 0 0 1px var(--line),var(--sh3);transition:transform .7s var(--ease),opacity .6s}
 .sframe .bar{display:flex;gap:7px;padding:3px 7px 10px}.sframe .bar i{width:10px;height:10px;border-radius:50%;background:#dde5ea}
 .sframe .imgs{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:#f2f6f8}
@@ -367,6 +369,34 @@ section{position:relative}
 @media(max-width:960px){.dl{grid-template-columns:minmax(0,1fr);border-radius:28px}}
 
 /* footer */
+
+/* FAQ */
+.faq{max-width:860px;margin:48px auto 0;display:grid;gap:12px}
+.faq details{background:#fff;border-radius:18px;box-shadow:0 0 0 1px var(--line),var(--sh1);padding:0 24px;transition:box-shadow .3s}
+.faq details[open]{box-shadow:0 0 0 1px rgba(13,148,136,.28),var(--sh2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;font:600 clamp(17px,1.5vw,19px)/1.5 var(--disp);color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f766e' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/15px no-repeat;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:8px}
+.faq .a{color:var(--ink2);font-size:17px;line-height:1.9;padding:0 0 22px;max-width:44em}
+.faq .a a{color:var(--teal2);font-weight:600}
+/* footer */
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px;padding:40px 0 30px;border-top:1px solid var(--line);margin-top:-10px}
+.ft-grid h4{margin:0 0 14px;font:600 13px var(--disp);color:var(--mute);letter-spacing:.3px}
+.ft-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ft-grid a{color:var(--ink2);text-decoration:none;font-size:15px}.ft-grid a:hover{color:var(--teal2)}
+.ft-brand p{margin:12px 0 0;color:var(--mute);font-size:15px;line-height:1.8;max-width:26em}
+.ft-brand .brand{font-size:20px}
+.ft-mail{display:inline-flex;align-items:center;gap:8px;direction:ltr;font:500 15px var(--mono)!important;color:var(--teal2)!important}
+@media(max-width:860px){.ft-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft-brand{grid-column:1/-1}}
+.ft-row{border-top:1px solid var(--line);padding-top:18px}
+/* phones: the installer is for Windows, so offer to send the link instead */
+.mob-note{display:none;margin-top:14px;font-size:14px;color:var(--mute)}
+html.mob .mob-note{display:block}
+.dl .mob-note{color:rgba(255,255,255,.65)}
+.toast-mini{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font:500 15px var(--body);opacity:0;transition:.35s;z-index:200;pointer-events:none}
+.toast-mini.on{opacity:1;transform:translate(-50%,0)}
 .ft{padding:20px 0 34px;overflow:hidden}
 .big{font:800 clamp(90px,21vw,320px)/.85 var(--disp);text-align:center;direction:ltr;letter-spacing:-6px;white-space:nowrap;user-select:none;background:linear-gradient(180deg,rgba(6,25,42,.13),rgba(6,25,42,0) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ft-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mute);font-size:14px;margin-top:10px}
@@ -396,7 +426,7 @@ section{position:relative}
 
 <header class="hd"><div class="hd-in">
   <a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
-  <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#who">منو إحنا</a></nav>
+  <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة</a><a href="#who">منو إحنا</a></nav>
   <a class="btn dark" href="#download">تنزيل مجاني</a>
 </div></header>
 
@@ -424,7 +454,7 @@ section{position:relative}
       <div class="stage-glow" aria-hidden="true"></div>
       <div class="win" id="win">
         <div class="win-bar"><i></i><i></i><i></i><span>labnova · لوحة التحكم</span></div>
-        <img src="img/dashboard.webp" alt="لوحة تحكم LabNova: زيارات اليوم والمقبوضات والربح" width="1800" height="1125" fetchpriority="high">
+        <img src="img/dashboard.webp?v=153" alt="لوحة تحكم LabNova: زيارات اليوم والمقبوضات والربح" width="1800" height="1125" fetchpriority="high">
       </div>
       <div class="float toast" data-p="-50" aria-hidden="true">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span>
@@ -613,6 +643,24 @@ section{position:relative}
   </div>
 </section>
 
+<section class="sec" id="faq" style="padding-top:40px">
+  <div class="wrap">
+    <div class="center" data-r>
+      <div class="eyebrow">الأسئلة الشائعة</div>
+      <h2 class="h2">قبل لا تنصّبه،<br><span class="soft">هاي أجوبة أكثر شي ينسأل.</span></h2>
+    </div>
+    <div class="faq" data-r>
+      <details><summary>وين تنحفظ بيانات المرضى؟ وهل توصلكم؟</summary><div class="a">تنحفظ على حاسبة مختبرك بس. LabNova ما يرسل بيانات المرضى لأي سيرفر مالنا، وإحنا ما نشوفها ولا نستلمها. تفاصيل أكثر بـ <a href="privacy.html">سياسة الخصوصية</a>.</div></details>
+      <details><summary>يشتغل إذا الإنترنت قطع؟</summary><div class="a">إي. الاستقبال والقبض واستلام النتائج من الأجهزة والطباعة كلها تشتغل على شبكة المختبر الداخلية. الإنترنت تحتاجه بس حتى الطبيب يفتح نتائج مرضاه من برّا المختبر، وحتى ترسل التقرير على الواتساب.</div></details>
+      <details><summary>شلون الطبيب يشوف نتائج مرضاه من برّا المختبر؟</summary><div class="a">من الإعدادات تشغّل «الوصول من برّا»، فيصير للمختبر رابط آمن (https). كل طبيب يدخل بحسابه ويشوف مرضاه هو بس. تگدر تطفيه بأي وقت، ولمن تطفيه تنقطع كل الجلسات اللي من برّا.</div></details>
+      <details><summary>شنو أجهزة التحليل اللي ينربط بيها؟</summary><div class="a">أي جهاز يرسل نتائجه بـ ASTM أو HL7، سواء بكيبل RS-232 أو بالشبكة TCP/IP. قبل لا تعتمد على الربط، افتح دليل جهازك على قسم LIS أو Host Interface وتأكد إنه يدعم واحد منهم.</div></details>
+      <details><summary>شنو يصير إذا خلصت التجربة أو الاشتراك؟</summary><div class="a">البيانات ما تنمسح أبداً. لمن تخلص التجربة، النظام يصير للقراءة بس: تشوف النتائج وتطبع وتاخذ نسخة احتياطية، لحد ما تفعّل الترخيص. وإذا انتهى اشتراك سنوي، عندك 15 يوم سماح يشتغل بيها النظام عادي قبل ما يصير للقراءة بس.</div></details>
+      <details><summary>شلون أحمي بياناتي من عطل الحاسبة؟</summary><div class="a">النظام ياخذ نسخة احتياطية تلقائية، وتگدر تفعّل نسخ مشفّرة بكلمة سر تنحفظ بمكان ثاني تختاره. والنسخة المشفّرة ما تنفتح بدون كلمة السر.</div></details>
+      <details><summary>شلون أتواصل وياكم للدعم أو الاشتراك؟</summary><div class="a">اكتبلنا على <a href="mailto:info@alzahabygroup.com" dir="ltr">info@alzahabygroup.com</a> واذكر اسم مختبرك ومدينتك، ونرجعلك.</div></details>
+    </div>
+  </div>
+</section>
+
 <section class="who" id="who">
   <div class="wrap" data-r>
     <div class="eyebrow">منو إحنا</div>
@@ -633,6 +681,7 @@ section{position:relative}
           <a class="btn light" id="dlb" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>تنزيل ملف التنصيب</a>
           <a class="btn ghost" id="wa" hidden target="_blank" rel="noopener"><svg><use href="#wa-ic"/></svg>تواصل على واتساب</a>
         </div>
+        <p class="mob-note">LabNova ينتصب على حاسبة ويندوز. دز الرابط لنفسك وافتحه من حاسبة المختبر، أو <a href="mailto:info@alzahabygroup.com" style="color:inherit">راسلنا</a>.</p>
         <div class="specs"><span>النظام <b>Windows 10 و 11</b></span><span>الحجم <b dir="ltr">22.4 MB</b></span><span>التجربة <b>3 أطباء + 3 موظفين</b></span></div>
         <div class="hash"><code id="sha"></code><button type="button" id="cp">نسخ</button></div>
         <p class="note">رمز التحقق SHA-256 لملف <span dir="ltr">LabNova-Setup-1.5.2.exe</span>، حتى تتأكد إن الملف وصلك سليم.</p>
@@ -655,6 +704,13 @@ section{position:relative}
 
 <footer class="ft">
   <div class="big" aria-hidden="true">LabNova</div>
+  <div class="wrap ft-grid">
+    <div class="ft-brand"><a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
+      <p>نظام عربي لإدارة المختبرات الطبية، يشتغل على حاسبة مختبرك. من تطوير الذهبي جروب.</p></div>
+    <div><h4>النظام</h4><ul><li><a href="#how">شلون يشتغل</a></li><li><a href="#features">المزايا</a></li><li><a href="#devices">ربط الأجهزة</a></li><li><a href="#download">التنزيل</a></li></ul></div>
+    <div><h4>المساعدة</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a class="ft-mail" href="mailto:info@alzahabygroup.com">info@alzahabygroup.com</a></li></ul></div>
+    <div><h4>قانوني</h4><ul><li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">شروط الاستخدام</a></li></ul></div>
+  </div>
   <div class="wrap ft-row"><span>LabNova — نظام إدارة المختبرات الطبية</span><span>© 2026 الذهبي جروب · سكاريا، تركيا · <span dir="ltr">LabNova v1.5.2</span></span></div>
 </footer>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="اللقطة بالحجم الكامل"><button type="button" class="lb-x" id="lbx" aria-label="إغلاق">×</button><span class="lb-t" id="lbt"></span><img id="lbi" alt=""></div>
@@ -674,6 +730,22 @@ const io = (el, fn, o) => { const ob = new IntersectionObserver(es => es.forEach
 const once = (el, fn, th) => io(el, (e, ob) => { if (e.isIntersecting) { ob.unobserve(e.target); fn(e.target); } }, { threshold: th || .3 });
 
 $('#dlb').href = CONFIG.download;
+
+/* on a phone the installer is useless: every download button sends the page link instead */
+const isMob = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+if (isMob) {
+  document.documentElement.classList.add('mob');
+  const link = 'https://labnovaiq.com/#download';
+  const toast = t => { let el = $('.toast-mini'); if (!el) { el = document.createElement('div'); el.className = 'toast-mini'; el.setAttribute('role', 'status'); document.body.appendChild(el); } el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('on'), 2600); };
+  const send = async e => {
+    e.preventDefault();
+    if (navigator.share) { try { await navigator.share({ title: 'LabNova — نظام إدارة المختبرات', text: 'رابط تنزيل LabNova، افتحه من حاسبة المختبر:', url: link }); return; } catch (x) { if (x.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(link); toast('انتسخ الرابط، افتحه من حاسبة المختبر'); } catch (_) { location.href = 'mailto:?subject=' + encodeURIComponent('رابط تنزيل LabNova') + '&body=' + encodeURIComponent(link); }
+  };
+  const sendIc = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 3v12M7 8l5-5 5 5"/></svg>';
+  [$('#dlb'), $('.hero .cta .btn.dark')].forEach(b => { if (!b) return; b.innerHTML = sendIc + 'دز الرابط لحاسبتك'; b.removeAttribute('download'); b.addEventListener('click', send); });
+  const hb = $('.hd .btn'); if (hb) hb.textContent = 'تنزيل للحاسبة';
+}
 $('#sha').textContent = CONFIG.sha256;
 if (CONFIG.whatsapp) { const w = $('#wa'); w.href = 'https://wa.me/' + CONFIG.whatsapp; w.hidden = false; }
 $('#cp').onclick = async e => { try { await navigator.clipboard.writeText(CONFIG.sha256); e.target.textContent = 'انتسخ ✓'; } catch (_) { e.target.textContent = 'حدّده وانسخه'; } };
@@ -708,8 +780,8 @@ const ST = [
   ['الاعتماد والتقرير', 'تراجعها وتعتمدها، والتقرير جاهز.', 'الاعتماد بيد المحلل أو المدير بس. التقرير يطلع بشعار مختبرك، للطباعة أو PDF.', ['الاعتماد', 'طباعة', 'PDF'], 'report'],
   ['المريض والطبيب', 'توصل لموبايل المريض والطبيب.', 'التقرير يوصل للمريض على الواتساب، والطبيب يشوف نتائج مرضاه بس من رابطه الخاص.', ['واتساب', 'بوابة الأطباء'], 'm_report']
 ];
-$('#steps').innerHTML = ST.map((s, i) => `<article class="step${i ? '' : ' on'}" data-i="${i}"><span class="n"><span>0${i + 1}</span><span style="font-family:var(--body);color:var(--ink2)">${s[0]}</span></span><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3].map(t => `<span>${t}</span>`).join('')}</div><div class="step-img${s[4][0] === 'm' ? ' ph' : ''}"><img src="img/${s[4]}.webp?v=152" alt="${s[1]}" loading="lazy"></div></article>`).join('');
-$('#simgs').innerHTML = ST.slice(0, 3).map((s, i) => `<img src="img/${s[4]}.webp?v=152" alt="" class="${i ? '' : 'on'}" loading="lazy" width="1800" height="1125">`).join('');
+$('#steps').innerHTML = ST.map((s, i) => `<article class="step${i ? '' : ' on'}" data-i="${i}"><span class="n"><span>0${i + 1}</span><span style="font-family:var(--body);color:var(--ink2)">${s[0]}</span></span><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3].map(t => `<span>${t}</span>`).join('')}</div><div class="step-img${s[4][0] === 'm' ? ' ph' : ''}"><img src="img/${s[4]}.webp?v=153" alt="${s[1]}" loading="lazy"></div></article>`).join('');
+$('#simgs').innerHTML = ST.slice(0, 3).map((s, i) => `<img src="img/${s[4]}.webp?v=153" alt="" class="${i ? '' : 'on'}" loading="lazy" width="1800" height="1125">`).join('');
 const sst = $('#sstage'), simg = $$('#simgs img');
 io($$('.step'), e => {
   if (!e.isIntersecting) return;
@@ -754,7 +826,7 @@ const SC = [
   ['sendouts', 'العينات الخارجية', 'متابعة الفحوصات المرسلة للمختبرات المرجعية لحد ما ترجع.']
 ];
 $('#tabs').innerHTML = SC.map((s, i) => `<button class="tab" role="tab" data-i="${i}">${s[1]}</button>`).join('');
-$('#pics').innerHTML = SC.map((s, i) => `<img src="img/${s[0]}.webp?v=152" alt="${s[1]} — ${s[2]}" loading="lazy" width="1800" height="1125">`).join('');
+$('#pics').innerHTML = SC.map((s, i) => `<img src="img/${s[0]}.webp?v=153" alt="${s[1]} — ${s[2]}" loading="lazy" width="1800" height="1125">`).join('');
 let cur = 0, auto = null, touched = false;
 const show = i => { cur = i; $$('.tab').forEach((t, k) => { t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i); }); $$('#pics img').forEach((p, k) => p.classList.toggle('on', k === i)); $('#scap').textContent = SC[i][2]; };
 show(0);
@@ -762,7 +834,7 @@ const stop = () => { clearInterval(auto); auto = null; };
 $('#tabs').addEventListener('click', e => { const t = e.target.closest('.tab'); if (t) { touched = true; stop(); show(+t.dataset.i); } });
 $('#tabs').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); touched = true; stop(); const n = (cur + (e.key === 'ArrowLeft' ? 1 : -1) + SC.length) % SC.length; show(n); $$('.tab')[n].focus(); } });
 const lb = $('#lb');
-const openLb = () => { touched = true; stop(); $('#lbi').src = 'img/' + SC[cur][0] + '.webp?v=152'; $('#lbi').alt = SC[cur][1]; $('#lbt').textContent = SC[cur][1]; lb.classList.add('on'); lb.scrollTop = 0; document.body.style.overflow = 'hidden'; lenis && lenis.stop(); $('#lbx').focus(); };
+const openLb = () => { touched = true; stop(); $('#lbi').src = 'img/' + SC[cur][0] + '.webp?v=153'; $('#lbi').alt = SC[cur][1]; $('#lbt').textContent = SC[cur][1]; lb.classList.add('on'); lb.scrollTop = 0; document.body.style.overflow = 'hidden'; lenis && lenis.stop(); $('#lbx').focus(); };
 const closeLb = () => { lb.classList.remove('on'); document.body.style.overflow = ''; lenis && lenis.start(); $('#zoom').focus(); };
 $('#pics').addEventListener('click', openLb); $('#zoom').addEventListener('click', openLb);
 $('#pics').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(); } });
