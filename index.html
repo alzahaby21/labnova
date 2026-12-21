@@ -637,9 +637,9 @@ section{position:relative}
         <div class="hash"><code id="sha"></code><button type="button" id="cp">نسخ</button></div>
         <p class="note">رمز التحقق SHA-256 لملف <span dir="ltr">LabNova-Setup-1.5.2.exe</span>، حتى تتأكد إن الملف وصلك سليم.</p>
         <div class="new"><h3>الجديد بهذا الإصدار</h3><ul>
-          <li>الوصفة الإلكترونية: الطبيب يكتب، والصيدلية تستلم وتأشّر شنو انصرف.</li>
-          <li>إذا علاج ما متوفر، يوصل تنبيه للطبيب ويصحّح الوصفة، وترجع للصيدلية.</li>
-          <li>فورم وصفة خاص بكل طبيب، وزر للاتصال بالصيدلية.</li>
+          <li>تقرير نتائج بتصميم جديد بهوية مختبرك، وباركود لكل مراجع.</li>
+          <li>ملخص بأول صفحة: كم نتيجة طبيعية، وكارت لكل قسم، والنتائج اللي تحتاج انتباه على شريط واطي / طبيعي / عالي.</li>
+          <li>الوصفة الطويلة تتوزّع على الصفحات بدون ما ينگص أي علاج.</li>
         </ul></div>
       </div>
       <ol class="steps">
@@ -708,8 +708,8 @@ const ST = [
   ['الاعتماد والتقرير', 'تراجعها وتعتمدها، والتقرير جاهز.', 'الاعتماد بيد المحلل أو المدير بس. التقرير يطلع بشعار مختبرك، للطباعة أو PDF.', ['الاعتماد', 'طباعة', 'PDF'], 'report'],
   ['المريض والطبيب', 'توصل لموبايل المريض والطبيب.', 'التقرير يوصل للمريض على الواتساب، والطبيب يشوف نتائج مرضاه بس من رابطه الخاص.', ['واتساب', 'بوابة الأطباء'], 'm_report']
 ];
-$('#steps').innerHTML = ST.map((s, i) => `<article class="step${i ? '' : ' on'}" data-i="${i}"><span class="n"><span>0${i + 1}</span><span style="font-family:var(--body);color:var(--ink2)">${s[0]}</span></span><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3].map(t => `<span>${t}</span>`).join('')}</div><div class="step-img${s[4][0] === 'm' ? ' ph' : ''}"><img src="img/${s[4]}.webp" alt="${s[1]}" loading="lazy"></div></article>`).join('');
-$('#simgs').innerHTML = ST.slice(0, 3).map((s, i) => `<img src="img/${s[4]}.webp" alt="" class="${i ? '' : 'on'}" loading="lazy" width="1800" height="1125">`).join('');
+$('#steps').innerHTML = ST.map((s, i) => `<article class="step${i ? '' : ' on'}" data-i="${i}"><span class="n"><span>0${i + 1}</span><span style="font-family:var(--body);color:var(--ink2)">${s[0]}</span></span><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3].map(t => `<span>${t}</span>`).join('')}</div><div class="step-img${s[4][0] === 'm' ? ' ph' : ''}"><img src="img/${s[4]}.webp?v=152" alt="${s[1]}" loading="lazy"></div></article>`).join('');
+$('#simgs').innerHTML = ST.slice(0, 3).map((s, i) => `<img src="img/${s[4]}.webp?v=152" alt="" class="${i ? '' : 'on'}" loading="lazy" width="1800" height="1125">`).join('');
 const sst = $('#sstage'), simg = $$('#simgs img');
 io($$('.step'), e => {
   if (!e.isIntersecting) return;
