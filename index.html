@@ -75,7 +75,17 @@ section{position:relative}
 .nav{display:flex;gap:26px;margin-inline-start:auto}
 .nav a{text-decoration:none;color:var(--ink2);font-size:15px;opacity:.75;transition:opacity .2s}.nav a:hover{opacity:1}
 .hd .btn{height:44px;padding:0 20px;font-size:14px}
-@media(max-width:960px){.nav{display:none}.hd .btn{margin-inline-start:auto}}
+.mbtn{display:none;width:44px;height:44px;border:0;border-radius:12px;background:rgba(6,25,42,.06);color:var(--ink);cursor:pointer;align-items:center;justify-content:center;flex:0 0 auto}
+.mbtn svg{width:22px;height:22px}.mbtn .x{display:none}.hd.open .mbtn .x{display:block}.hd.open .mbtn .b{display:none}
+.mbtn:focus-visible,.mnav a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.mnav{display:none;max-width:1180px;margin:8px auto 0;padding:8px;border-radius:18px;background:rgba(255,255,255,.94);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 0 0 1px var(--line),0 24px 50px -24px rgba(6,25,42,.35)}
+.mnav a{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:12px;text-decoration:none;color:var(--ink);font:600 16px var(--disp)}
+.mnav a::after{content:"‹";color:var(--mute);font-size:20px;line-height:1}
+.mnav a:hover,.mnav a:active{background:var(--mint)}
+.mnav a+a{border-top:1px solid var(--line)}
+@media(max-width:960px){.nav{display:none}.hd .btn{margin-inline-start:auto}.mbtn{display:inline-flex}.hd.open .mnav{display:block;animation:mnIn .22s var(--ease)}}
+@keyframes mnIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media(max-width:380px){.hd .btn{padding:0 14px;font-size:13px}}
 
 /* hero */
 .hero{padding:150px 0 0;overflow:hidden}
@@ -428,7 +438,10 @@ html.mob .mob-note{display:block}
   <a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
   <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة</a><a href="#who">منو إحنا</a></nav>
   <a class="btn dark" href="#download">تنزيل مجاني</a>
-</div></header>
+  <button class="mbtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mnav"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<nav class="mnav" id="mnav" aria-label="أقسام الصفحة"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة الشائعة</a><a href="#download">التنزيل</a><a href="#who">منو إحنا</a></nav>
+</header>
 
 <main id="top">
 <section class="hero">
@@ -629,7 +642,7 @@ html.mob .mob-note{display:block}
   </div>
 </section>
 
-<section class="sec" style="padding-top:20px">
+<section class="sec" style="padding-top:20px;padding-bottom:40px">
   <div class="wrap">
     <div class="center" data-r>
       <div class="eyebrow">بياناتك عندك</div>
@@ -643,7 +656,7 @@ html.mob .mob-note{display:block}
   </div>
 </section>
 
-<section class="sec" id="faq" style="padding-top:40px">
+<section class="sec" id="faq" style="padding-top:56px">
   <div class="wrap">
     <div class="center" data-r>
       <div class="eyebrow">الأسئلة الشائعة</div>
@@ -725,6 +738,15 @@ const CONFIG = {
   whatsapp: ''          // e.g. '9647XXXXXXXXX' to show the WhatsApp button
 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+/* phone menu */
+{ const hd = $('.hd'), mb = $('.mbtn');
+  const setOpen = v => { hd.classList.toggle('open', v); mb.setAttribute('aria-expanded', v); mb.setAttribute('aria-label', v ? 'سدّ القائمة' : 'القائمة'); };
+  mb.addEventListener('click', e => { e.stopPropagation(); setOpen(!hd.classList.contains('open')); });
+  $$('.mnav a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('click', e => { if (hd.classList.contains('open') && !hd.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && hd.classList.contains('open')) { setOpen(false); mb.focus(); } });
+  addEventListener('resize', () => { if (innerWidth > 960) setOpen(false); }); }
 const lite = document.documentElement.classList.contains('lite');
 const io = (el, fn, o) => { const ob = new IntersectionObserver(es => es.forEach(e => fn(e, ob)), o || { threshold: .3 }); (el.length !== undefined ? el : [el]).forEach(x => ob.observe(x)); return ob; };
 const once = (el, fn, th) => io(el, (e, ob) => { if (e.isIntersecting) { ob.unobserve(e.target); fn(e.target); } }, { threshold: th || .3 });
