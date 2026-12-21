@@ -1,0 +1,20 @@
+{
+ "m": {
+  "kind": "labnova-update",
+  "product": "LabNova",
+  "version": "1.5.4",
+  "date": "2026-12-22",
+  "title": "التحديثات صارت توصلك داخل النظام",
+  "notes": [
+   "إشعار منبثق برنّة للمدير من تنزل نسخة جديدة، وزر «حدّث الآن»",
+   "التنزيل بالخلفية مع شريط تقدم، والموظفين يكملون شغلهم",
+   "النظام يرفض أي ملف ما عليه توقيعنا أو تغيّر بالطريق",
+   "بعد التنصيب الخادم يرجع وحده وكل الشاشات تتحدث",
+   "الفحص الإضافي التلقائي حسب النتيجة (Reflex)"
+  ],
+  "size": 22753164,
+  "sha256": "96cddf01d38670f7ac2617de8799ddfbc70172c6eda6b69eef2619110421f76f",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.4/LabNova-Setup-1.5.4.exe"
+ },
+ "sig": "YzVqgu0trI51v_6qJSzurkZ8MgbvvjPjkBtm_HTotBnCeiUtbbUwHZbFQYu2M4tDDFQsdKDUGA_9aJ9yUP7LCA"
+}
