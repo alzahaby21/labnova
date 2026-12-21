@@ -2,19 +2,18 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "date": "2026-12-22",
-  "title": "التحديثات صارت توصلك داخل النظام",
+  "title": "الطلبات توصل من نظام المستشفى",
   "notes": [
-   "إشعار منبثق برنّة للمدير من تنزل نسخة جديدة، وزر «حدّث الآن»",
-   "التنزيل بالخلفية مع شريط تقدم، والموظفين يكملون شغلهم",
-   "النظام يرفض أي ملف ما عليه توقيعنا أو تغيّر بالطريق",
-   "بعد التنصيب الخادم يرجع وحده وكل الشاشات تتحدث",
-   "الفحص الإضافي التلقائي حسب النتيجة (Reflex)"
+   "استلام الطلبات من نظام المستشفى (HL7 و FHIR) بدون كتابة يدوية",
+   "تحاليل السوائل الجسمية: CSF و Synovial مع زرعهن",
+   "تسجيل الدخول يبقى بعد التحديث وإعادة تشغيل الخادم",
+   "التحقق من حالة الاشتراك، وزر «تحقق من الترخيص الآن»"
   ],
-  "size": 22753164,
-  "sha256": "96cddf01d38670f7ac2617de8799ddfbc70172c6eda6b69eef2619110421f76f",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.4/LabNova-Setup-1.5.4.exe"
+  "size": 22791136,
+  "sha256": "b2458c50b38f5c030b301007b068023e74e9e2304abe622bd55767be09a304e0",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.5/LabNova-Setup-1.5.5.exe"
  },
- "sig": "YzVqgu0trI51v_6qJSzurkZ8MgbvvjPjkBtm_HTotBnCeiUtbbUwHZbFQYu2M4tDDFQsdKDUGA_9aJ9yUP7LCA"
+ "sig": "uXT17huW4dAFk6Zi2xR-YBw7VkE7efaF47NNe8GlFDAzIbx65Yo-E1P8fElNpz7tO6w9tJE_jQEfl-oPWdiFCQ"
 }
