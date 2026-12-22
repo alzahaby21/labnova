@@ -2,18 +2,19 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.5.5",
+  "version": "1.5.6",
   "date": "2026-12-22",
-  "title": "الطلبات توصل من نظام المستشفى",
+  "title": "تقرير بتصميم جديد وفورم المختبر PDF",
   "notes": [
-   "استلام الطلبات من نظام المستشفى (HL7 و FHIR) بدون كتابة يدوية",
-   "تحاليل السوائل الجسمية: CSF و Synovial مع زرعهن",
-   "تسجيل الدخول يبقى بعد التحديث وإعادة تشغيل الخادم",
-   "التحقق من حالة الاشتراك، وزر «تحقق من الترخيص الآن»"
+   "تقرير بتصميم جديد: اسم المختبر وأصحاب الإجازة فوك، والعنوان والهاتف جوه كل ورقة",
+   "فورم المختبر الخاص يترفع كملف PDF بحجم A4",
+   "تقرير تراكمي لنتائج المريض وملصقات للأنابيب",
+   "رسالة واتساب «النتيجة جاهزة» وحجز السحب المنزلي",
+   "مراقبة الجودة من نتائج المرضى وشرح النتائج للمريض بلغة بسيطة"
   ],
-  "size": 22791136,
-  "sha256": "b2458c50b38f5c030b301007b068023e74e9e2304abe622bd55767be09a304e0",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.5/LabNova-Setup-1.5.5.exe"
+  "size": 22829244,
+  "sha256": "517d526c652176263741c86749d21cca5b0ebbf40298415a83c857316d34e3d0",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.6/LabNova-Setup-1.5.6.exe"
  },
- "sig": "uXT17huW4dAFk6Zi2xR-YBw7VkE7efaF47NNe8GlFDAzIbx65Yo-E1P8fElNpz7tO6w9tJE_jQEfl-oPWdiFCQ"
+ "sig": "_kcGzNwzHShx4g87MgjnVPOwPjZlMpnOuQuAJ_eSWInFKHBCBtI-Wnx-3XESI4XvA2M-jHrIZhanOk38I8w3Aw"
 }
