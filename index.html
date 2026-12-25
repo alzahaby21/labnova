@@ -322,17 +322,35 @@ section{position:relative}
 .flow-cap{font-size:12.5px;color:var(--mute);margin-top:12px;text-align:center}
 @media(max-width:900px){.dev-grid{grid-template-columns:minmax(0,1fr)}}
 
-/* more features */
-.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:56px;border-top:1px solid var(--line)}
-.more div{padding:28px 24px 28px 0;border-bottom:1px solid var(--line)}
-.more div:not(:nth-child(4n)){border-inline-end:1px solid var(--line);padding-inline-end:24px}
-.more div:not(:nth-child(4n+1)){padding-inline-start:24px}
-.more svg{width:24px;height:24px;color:var(--teal)}
-.more h3{font-size:17px;margin:14px 0 6px}
-.more p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.7}
-@media(max-width:900px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}.more div{padding:22px 16px!important;border-inline-end:0!important}.more div:nth-child(odd){border-inline-end:1px solid var(--line)!important}}
-
 /* trust */
+/* what sets it apart */
+.why-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
+.why div{position:relative;background:var(--white);border-radius:22px;padding:26px 22px 24px;box-shadow:var(--sh1);border:1px solid var(--line2);overflow:hidden}
+.why div::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--gold),var(--teal3))}
+.why h3{font-size:18px;margin:0 0 8px}.why p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.75}
+@media(max-width:1000px){.why-top{grid-template-columns:minmax(0,1fr);gap:16px}.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.why{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:36px}}
+/* feature map */
+.at{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:48px auto 22px;max-width:1000px}
+.at button{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink2);font:600 15px var(--disp);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s var(--ease)}
+.at button svg{width:18px;height:18px;color:var(--teal)}
+.at button em{font:600 12px var(--mono);font-style:normal;color:var(--mute);background:var(--bg);border-radius:999px;padding:1px 7px}
+.at button:hover{border-color:rgba(13,148,136,.4);transform:translateY(-1px)}
+.at button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.at button[aria-selected="true"] svg{color:var(--teal3)}.at button[aria-selected="true"] em{background:rgba(255,255,255,.12);color:#cfe9e6}
+.ags{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.ags.all{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ag{background:var(--white);border-radius:26px;padding:28px 30px;box-shadow:var(--sh2);border:1px solid var(--line2)}
+.ag-h{display:flex;align-items:center;gap:10px;font-size:20px;margin:0 0 6px}.ag-h svg{width:24px;height:24px;color:var(--teal)}
+.ag ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.ags.all .ag ul{grid-template-columns:minmax(0,1fr)}
+.ag li{padding:16px 0;border-top:1px solid var(--line2)}
+.ag li b{display:block;font:600 16px var(--disp);margin-bottom:4px}.ag li span{display:block;color:var(--mute);font-size:14.5px;line-height:1.7}
+html:not(.js) .ags{grid-template-columns:repeat(2,minmax(0,1fr))}html:not(.js) .at{display:none}html:not(.js) .ag ul{grid-template-columns:minmax(0,1fr)}
+@media(max-width:900px){.ag ul{grid-template-columns:repeat(2,minmax(0,1fr))}.ags.all{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.at{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:36px -24px 18px;padding:0 24px 6px;scrollbar-width:none}.at::-webkit-scrollbar{display:none}.at button{flex:none}
+  .ag{padding:22px 20px;border-radius:20px}.ag ul{grid-template-columns:minmax(0,1fr)}.ag li{padding:13px 0}}
 .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
 .trust div{border-radius:24px;padding:30px;background:linear-gradient(180deg,#fff,#f4f9f8);box-shadow:inset 0 0 0 1px var(--line)}
 .trust .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--ink);color:var(--gold2)}
@@ -440,11 +458,11 @@ html.mob .mob-note{display:block}
 
 <header class="hd"><div class="hd-in">
   <a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
-  <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة</a><a href="#who">منو إحنا</a></nav>
+  <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#all">كل الميزات</a><a href="#why">شنو يميّزه</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة</a><a href="#who">منو إحنا</a></nav>
   <a class="btn dark" href="#download">تنزيل مجاني</a>
   <button class="mbtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mnav"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
-<nav class="mnav" id="mnav" aria-label="أقسام الصفحة"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة الشائعة</a><a href="#download">التنزيل</a><a href="#who">منو إحنا</a></nav>
+<nav class="mnav" id="mnav" aria-label="أقسام الصفحة"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#all">كل الميزات</a><a href="#why">شنو يميّزه</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة الشائعة</a><a href="#download">التنزيل</a><a href="#who">منو إحنا</a></nav>
 </header>
 
 <main id="top">
@@ -580,6 +598,17 @@ html.mob .mob-note{display:block}
   </div>
 </section>
 
+<section class="sec" id="why" style="padding-top:40px">
+  <div class="wrap">
+    <div class="why-top" data-r>
+      <div><div class="eyebrow">شنو يميّزه</div>
+      <h2 class="h2">مو بس برنامج حسابات<br><span class="soft">بيه خانة للنتائج.</span></h2></div>
+      <p class="sub" style="margin:0">LabNova انبنى لشغل المختبر نفسه: من العينة للجهاز للتقرير للمريض، ويا الجودة والاعتماد والفلوس والفروع.</p>
+    </div>
+    <div class="why"><div data-r><h3>يشتغل حتى لو الإنترنت قطع</h3><p>النظام وبياناتك على حاسبة بمختبرك، مو على سيرفر برّا. الاستقبال والأجهزة والتقارير تبقى شغّالة.</p></div><div data-r><h3>عربي من الأساس</h3><p>كل شاشة ورسالة بالعربي ومن اليمين لليسار، بالدينار وبكلام يفهمه الموظف والمريض.</p></div><div data-r><h3>الجهاز يكتب النتيجة</h3><p>ربط مباشر ويا أجهزة التحليل، فيقل الإدخال اليدوي وتقل الأخطاء.</p></div><div data-r><h3>تقرير ما ينزوّر</h3><p>كل تقرير معتمد عليه رمز تحقق، وأي شخص يتأكد منه بكاميرا تلفونه.</p></div><div data-r><h3>أدوات الاعتماد جوّه النظام</h3><p>السيطرة النوعية والأجهزة وكفاءة الموظفين والوثائق، بمكان واحد وجاهزة للمدقق.</p></div><div data-r><h3>كل واحد عنده رابطه</h3><p>الطبيب والمختبر المُرسِل والمريض وصاحب المختبر، كل واحد يشوف اللي يخصه بس.</p></div><div data-r><h3>يتحدّث وحده</h3><p>الميزات الجديدة توصل لمختبرك من داخل النظام، بملف تحديث موقّع.</p></div><div data-r><h3>تنصيب بدقائق</h3><p>ملف واحد تنصّبه على حاسبة المختبر، وتجربة 14 يوم قبل ما تقرر.</p></div></div>
+  </div>
+</section>
+
 <section class="sec dark" id="video">
   <div class="wrap vid-grid">
     <div data-r>
@@ -636,13 +665,15 @@ html.mob .mob-note{display:block}
   </div>
 </section>
 
-<section class="sec" style="padding-top:40px">
+<section class="sec" id="all" style="padding-top:40px">
   <div class="wrap">
-    <div data-r>
-      <div class="eyebrow">وبعد</div>
-      <h2 class="h2">وكل اللي يحتاجه المختبر.</h2>
+    <div class="center" data-r>
+      <div class="eyebrow">كل اللي بالنظام</div>
+      <h2 class="h2">51 ميزة،<br><span class="soft">مرتبة حسب شغل المختبر.</span></h2>
+      <p class="sub">اختار قسم وشوف شنو يسوي النظام بيه. كل هاي موجودة بنفس البرنامج، بدون إضافات تشتريها منفصلة.</p>
     </div>
-    <div class="more" id="more"></div>
+    <div class="at" role="tablist" aria-label="أقسام الميزات" data-r><button type="button" role="tab" data-g="rec" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span>الاستقبال والمرضى</span><em>6</em></button><button type="button" role="tab" data-g="lab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.2 9.1A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.9L14 9V3M7.2 15h9.6"/></svg><span>العينة والنتيجة</span><em>9</em></button><button type="button" role="tab" data-g="qa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>الجودة والاعتماد</span><em>7</em></button><button type="button" role="tab" data-g="rep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5M9 13h6M9 17h4"/></svg><span>التقرير والمريض</span><em>8</em></button><button type="button" role="tab" data-g="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c.8-3.5 3.5-5 7-5s6.2 1.5 7 5M16 3.5a4 4 0 0 1 0 7.5M18 15c2 .6 3.4 2.4 4 6"/></svg><span>الأطباء والجهات</span><em>6</em></button><button type="button" role="tab" data-g="money"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v12H4zM4 11h16M16 15h1"/></svg><span>الفلوس والمخزن</span><em>5</em></button><button type="button" role="tab" data-g="adm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 6-12 3-12 6"/></svg><span>الإدارة والفروع</span><em>6</em></button><button type="button" role="tab" data-g="sec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg><span>الحماية والبيانات</span><em>4</em></button><button type="button" role="tab" data-g="*" class="at-all"><span>الكل</span></button></div>
+    <div class="ags" id="ags"><div class="ag" data-g="rec" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg>الاستقبال والمرضى</h3><ul><li><b>تسجيل زيارة بدقيقة</b><span>تكتب اسم المريض أو رقمه، تختار الفحوصات، والسعر والخصم والمقبوض ينحسبون وحدهم.</span></li><li><b>ملف لكل مريض</b><span>كل زياراته ونتائجه وفلوسه بمكان واحد، ورسم يبين تطور نتائجه.</span></li><li><b>بحث سريع</b><span>بالاسم أو الهاتف أو رقم الزيارة، من أي شاشة.</span></li><li><b>الطلبات الواردة</b><span>طلبات الأطباء والمختبرات توصل للاستقبال جاهزة قبل ما يجي المريض.</span></li><li><b>السحب المنزلي</b><span>حجز موعد السحب من البيت، توزيعه، وطباعة جولة اليوم.</span></li><li><b>ملصقات وباركود</b><span>ملصق لكل أنبوب بنوع العينة، وقارئ الباركود يقراه.</span></li></ul></div><div class="ag" data-g="lab" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.2 9.1A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.9L14 9V3M7.2 15h9.6"/></svg>العينة والنتيجة</h3><ul><li><b>قائمة عمل للمحلل</b><span>كل عينة بانتظار نتيجة، مرتبة حسب الوقت، والمتأخر يطلع أول.</span></li><li><b>ربط أجهزة التحليل</b><span>ASTM و HL7 بالشبكة أو بالكيبل التسلسلي. النتيجة تنكتب وحدها بدون إدخال يدوي.</span></li><li><b>قيم طبيعية حسب العمر والجنس</b><span>لكل فحص حدوده، وتقدر تعدّلها حسب كواشفك.</span></li><li><b>فحص إضافي تلقائي (Reflex)</b><span>إذا النتيجة طلعت بحد معيّن، النظام يقترح الفحص التكميلي.</span></li><li><b>مقارنة ويا النتيجة السابقة (Delta)</b><span>ينبّه إذا النتيجة تغيّرت فجأة عن آخر مرة لنفس المريض.</span></li><li><b>النتائج الحرجة</b><span>تنبيه فوري، وسجل بمنو اتصل بالطبيب ومتى.</span></li><li><b>العينات المرفوضة</b><span>سبب الرفض وطلب سحب جديد، وتنحسب بمؤشرات الجودة.</span></li><li><b>سوائل الجسم</b><span>تقارير CSF والسائل المفصلي وغيرها.</span></li><li><b>العينات الخارجية</b><span>الإرسال لمختبر مرجعي، كلفته، ومتابعة اللي تأخر.</span></li></ul></div><div class="ag" data-g="qa" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>الجودة والاعتماد</h3><ul><li><b>السيطرة النوعية Westgard</b><span>قراءات السيطرة اليومية ورسم Levey-Jennings، والمرفوض يوقف اعتماد النتائج لحد ما يتصلّح.</span></li><li><b>جودة من نتائج المرضى (PBRTQC)</b><span>ينبّه إذا معدل نتائج اليوم انحرف عن المعتاد، حتى بين قراءات السيطرة.</span></li><li><b>مؤشرات الجودة</b><span>وقت النتيجة TAT، نسبة العينات المرفوضة، والنتائج الحرجة بكل شهر.</span></li><li><b>سجل الأجهزة وصيانتها</b><span>الصيانة والمعايرة والأعطال، والموعد الجاي ينحسب وحده.</span></li><li><b>كفاءة الموظفين</b><span>التدريبات وتقييم الكفاءة لكل موظف ولحد متى يبقى ساري.</span></li><li><b>الوثائق المعتمدة</b><span>دليل الجودة وإجراءات العمل SOP، ومنو قرا كل نسخة.</span></li><li><b>جاهز للمدقق</b><span>كل سجل ينطبع بورقة A4 بيها مكان التوقيع، حسب متطلبات ISO 15189.</span></li></ul></div><div class="ag" data-g="rep" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5M9 13h6M9 17h4"/></svg>التقرير والمريض</h3><ul><li><b>تقرير A4 باسم مختبرك</b><span>الشعار وأسماء أصحاب الإجازة فوك، والعنوان جوه، وكل نتيجة وياها مسطرة تبين وين وكعت.</span></li><li><b>فورم مختبرك PDF</b><span>ترفع ورقتك الخاصة كملف PDF، والنتائج تنطبع فوكها بالضبط.</span></li><li><b>رمز تحقق QR</b><span>أي شخص يمسح الرمز يعرف إذا التقرير أصلي. الورقة المزوّرة تنكشف.</span></li><li><b>النتيجة على الواتساب</b><span>رسالة للمريض أول ما تنعتمد نتيجته، ويا رابط التقرير.</span></li><li><b>صفحة نتائج المريض</b><span>رابط خاص بيه كل نتائجه ورسم تطورها، يفتحه من تلفونه بأي وقت.</span></li><li><b>شرح النتيجة بكلام بسيط</b><span>صفحة تشرح للمريض شنو يعني كل فحص، والطبيب هو اللي يقرر.</span></li><li><b>التقرير التراكمي</b><span>نتائج المريض السابقة بجدول واحد حتى تبين الزيادة والنقصان.</span></li><li><b>تذكير الفحص الدوري</b><span>قائمة بالمرضى اللي صار وقت إعادة فحصهم، ورسالة جاهزة لكل واحد.</span></li></ul></div><div class="ag" data-g="doc" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c.8-3.5 3.5-5 7-5s6.2 1.5 7 5M16 3.5a4 4 0 0 1 0 7.5M18 15c2 .6 3.4 2.4 4 6"/></svg>الأطباء والجهات</h3><ul><li><b>بوابة الطبيب</b><span>كل طبيب يشوف نتائج مرضاه بس، ويطلب تحليل من موبايله.</span></li><li><b>بوابة المختبر المُرسِل</b><span>المختبرات اللي ترسل عيناتها إلك تتابع نتائجها وحسابها بنفسها.</span></li><li><b>الوصفات والصيدلية</b><span>الطبيب يكتب الوصفة وتوصل للصيدلية المرتبطة.</span></li><li><b>التأمين الصحي</b><span>الجهات المتعاقدة، حصة المريض وحصة الجهة، والمطالبات الشهرية.</span></li><li><b>كشف حساب للجهات</b><span>المختبرات المُرسِلة وشركات التأمين، بالشهر وبالمدفوع والباقي.</span></li><li><b>ربط ويا الأنظمة الثانية</b><span>تبادل الطلبات والنتائج بصيغة HL7 و FHIR.</span></li></ul></div><div class="ag" data-g="money" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v12H4zM4 11h16M16 15h1"/></svg>الفلوس والمخزن</h3><ul><li><b>الصندوق والورديات</b><span>كل موظف يفتح ورديته ويغلقها، والنقص أو الزيادة يطلع وحده.</span></li><li><b>التسعير والأرباح</b><span>سعر وكلفة كل فحص، وربح كل زيارة.</span></li><li><b>التقارير المالية</b><span>الدخل والمقبوض والديون باليوم والشهر والسنة.</span></li><li><b>المخزن</b><span>الكواشف بدفعاتها وتواريخ انتهائها، وتنبيه النقص والمنتهي.</span></li><li><b>بنك الدم</b><span>الوحدات وفصائلها وحركتها داخل المختبر.</span></li></ul></div><div class="ag" data-g="adm" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 6-12 3-12 6"/></svg>الإدارة والفروع</h3><ul><li><b>ملخص المختبر على التلفون</b><span>صاحب المختبر يشوف دخل اليوم والربح والمقارنة ويا أمس والشهر الماضي.</span></li><li><b>أكثر من فرع</b><span>كل فرع بموظفيه وترقيم زياراته وعنوانه على التقرير، على نفس النظام.</span></li><li><b>لوحة الفروع</b><span>كل الفروع بشاشة وحدة: الشغل والدخل والمشاكل، بلون أخضر وأصفر وأحمر.</span></li><li><b>أدوار وصلاحيات</b><span>مدير، استقبال، محلل، طبيب، مختبر مُرسِل، وصيدلية. كل واحد يشوف شغله بس.</span></li><li><b>الدخول من برّا المختبر</b><span>رابط ثابت باسم مختبرك على labnovaiq.com، حتى الأطباء وصاحب المختبر يفتحونه من أي مكان.</span></li><li><b>يتحدّث وحده</b><span>التحديث الجديد يوصل من داخل النظام بإشعار، وتحدّث بضغطة.</span></li></ul></div><div class="ag" data-g="sec" role="tabpanel"><h3 class="ag-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg>الحماية والبيانات</h3><ul><li><b>البيانات على حاسبتك</b><span>النظام يشتغل على حاسبة بالمختبر، حتى لو الإنترنت قطع.</span></li><li><b>سجل التدقيق</b><span>منو غيّر شنو ومتى، لكل تعديل.</span></li><li><b>التحقق بخطوتين</b><span>رمز من التلفون ويا كلمة السر.</span></li><li><b>نسخ احتياطي</b><span>نسخة تلقائية، ونسخة مشفّرة لفلاشة أو قرص ثاني.</span></li></ul></div></div>
   </div>
 </section>
 
@@ -724,7 +755,7 @@ html.mob .mob-note{display:block}
   <div class="wrap ft-grid">
     <div class="ft-brand"><a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
       <p>نظام عربي لإدارة المختبرات الطبية، يشتغل على حاسبة مختبرك. من تطوير الذهبي جروب.</p></div>
-    <div><h4>النظام</h4><ul><li><a href="#how">شلون يشتغل</a></li><li><a href="#features">المزايا</a></li><li><a href="#devices">ربط الأجهزة</a></li><li><a href="#download">التنزيل</a></li></ul></div>
+    <div><h4>النظام</h4><ul><li><a href="#how">شلون يشتغل</a></li><li><a href="#features">المزايا</a></li><li><a href="#all">كل الميزات</a></li><li><a href="#why">شنو يميّزه</a></li><li><a href="#devices">ربط الأجهزة</a></li><li><a href="#download">التنزيل</a></li></ul></div>
     <div><h4>المساعدة</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a class="ft-mail" href="mailto:info@alzahabygroup.com">info@alzahabygroup.com</a></li></ul></div>
     <div><h4>قانوني</h4><ul><li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">شروط الاستخدام</a></li></ul></div>
   </div>
@@ -885,21 +916,17 @@ const run = () => {
 io($('.term'), e => { const was = on; on = e.isIntersecting; if (on && !was) run(); else if (!on) T.forEach(clearTimeout); }, { threshold: .3 });
 
 /* more features */
-const MORE = [
-  ['المخزن', 'المواد والكواشف، والصرف والاستلام، وتنبيه النقص.', '<path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/>'],
-  ['بنك الدم', 'الوحدات وفصائلها وحركتها داخل المختبر.', '<path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/>'],
-  ['التأمين الصحي', 'الجهات المتعاقدة وحصة المريض وحصة الجهة.', '<path d="M4 6h16v12H4zM4 10h16M8 15h3"/>'],
-  ['العينات الخارجية', 'الإرسال للمختبر المرجعي وكلفته ومتابعة المتأخر.', '<path d="M21 3 10 14M21 3l-6.5 18-4-8.5-8.5-4z"/>'],
-  ['المختبرات المرسلة', 'حسابات المختبرات والجهات اللي ترسل عيناتها إلك.', '<path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c.8-3.5 3.5-5 7-5s6.2 1.5 7 5M16 3.5a4 4 0 0 1 0 7.5M18 15c2 .6 3.4 2.4 4 6"/>'],
-  ['الفروع', 'أكثر من فرع بنظام واحد، وتقارير لكل فرع.', '<path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 6-12 3-12 6"/>'],
-  ['الأدوار والصلاحيات', 'مدير، مدخل بيانات، محلل، وطبيب. كل واحد يشوف شغله.', '<path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/>'],
-  ['النسخ الاحتياطي', 'نسخة تلقائية لقرص ثاني حتى ما تضيع بيانات المختبر.', '<path d="M4 5h16v14H4zM4 13h16M8 17h.01"/>']
-];
-$('#more').innerHTML = MORE.map(m => `<div data-r>${ic(m[2])}<h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+/* feature map: tabs filter the groups; without JS every group shows */
+(() => {
+  const at = $$('.at button'), gs = $$('.ag');
+  const show = k => { at.forEach(b => b.setAttribute('aria-selected', b.dataset.g === k)); gs.forEach(g => g.hidden = k !== '*' && g.dataset.g !== k); $('#ags').classList.toggle('all', k === '*'); };
+  at.forEach(b => b.onclick = () => { show(b.dataset.g); const s = b.parentElement; if (s.scrollWidth > s.clientWidth) s.scrollTo({ left: b.offsetLeft - (s.clientWidth - b.offsetWidth) / 2, behavior: 'smooth' }); });
+  show(at[0].dataset.g);
+})();
 
 /* reveal on scroll */
 const r = $$('[data-r]');
-r.forEach(el => { const p = el.parentElement; if (p.matches('.bento,.more,.trust')) el.style.transitionDelay = ([...p.children].indexOf(el) % 3) * 90 + 'ms'; });
+r.forEach(el => { const p = el.parentElement; if (p.matches('.bento,.why,.trust')) el.style.transitionDelay = ([...p.children].indexOf(el) % 3) * 90 + 'ms'; });
 if (lite) r.forEach(el => el.classList.add('in'));
 else io(r, (e, ob) => { if (e.isIntersecting) { e.target.classList.add('in'); ob.unobserve(e.target); } }, { rootMargin: '0px 0px -8% 0px' });
 });
