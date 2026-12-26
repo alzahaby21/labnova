@@ -2,20 +2,20 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.5.7",
+  "version": "1.5.8",
   "date": "2026-12-26",
-  "title": "رمز التحقق، تذكير المرضى، أدوات ISO ولوحة الفروع",
+  "title": "الربح الصافي، دوام الموظفين وتقرير الشهر",
   "notes": [
-   "رمز تحقق QR على التقرير يكشف الورقة المزوّرة",
-   "تذكير المرضى بموعد إعادة الفحص الدوري برسالة واتساب جاهزة",
-   "ملخص المختبر لصاحبه على التلفون: الدخل والربح والمقارنة",
-   "رابط خاص للمريض بيه كل نتائجه ورسم تطورها",
-   "أدوات الاعتماد ISO 15189: الأجهزة، كفاءة الموظفين، الوثائق",
-   "لوحة وحدة لكل الفروع بالشغل والدخل والمشاكل"
+   "المصاريف والربح الصافي الحقيقي، وعمولات الأطباء المحوِّلين",
+   "المخزن ينقص الكواشف تلقائياً مع كل فحص، وطلبات الشراء من الموردين",
+   "دوام الموظفين: حضور وانصراف وحساب الغياب والتأخير",
+   "تقرير شهري للمالك بملف PDF",
+   "ترميز LOINC العالمي لأغلب الفحوصات",
+   "ملف PDF يطلع حتى لو ماكو Edge على حاسبة الخادم"
   ],
-  "size": 22863124,
-  "sha256": "344cdcd97cfdecd411c89d7a618d2d005f0607377d0de5870085b91c88f67272",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.7/LabNova-Setup-1.5.7.exe"
+  "size": 22920884,
+  "sha256": "ecd1ca5456c1c1bfbf6224f11ce0e5de27a2d428e8739388b3e02e38f6adafa0",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.8/LabNova-Setup-1.5.8.exe"
  },
- "sig": "Z6rYWn1jh7L3xturGBZd_4kkpccIDRgL-1u_PlQfx9qDKY49OUIQR15D8Qd28SD_RLxo_XeWMYtZn15GvbX5BQ"
+ "sig": "vO3aZFi10EZd-a4aD2Yb9UVlEvBvzANpYI3YEOm24Gvu5akf-3dLhH1x5zUtuo1hZgCcomdVMZsqhDmtEnGmBw"
 }
