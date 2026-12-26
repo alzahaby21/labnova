@@ -2,20 +2,17 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.5.8",
-  "date": "2026-12-26",
-  "title": "الربح الصافي، دوام الموظفين وتقرير الشهر",
+  "version": "1.5.9",
+  "date": "2026-12-27",
+  "title": "LabNova 1.5.9",
   "notes": [
-   "المصاريف والربح الصافي الحقيقي، وعمولات الأطباء المحوِّلين",
-   "المخزن ينقص الكواشف تلقائياً مع كل فحص، وطلبات الشراء من الموردين",
-   "دوام الموظفين: حضور وانصراف وحساب الغياب والتأخير",
-   "تقرير شهري للمالك بملف PDF",
-   "ترميز LOINC العالمي لأغلب الفحوصات",
-   "ملف PDF يطلع حتى لو ماكو Edge على حاسبة الخادم"
+   "زر «بلّغ عن مشكلة» بأعلى كل صفحة: الموظف يكتب شنو صار بجملة، والبرنامج يضيف وحده الصفحة والوقت ونسخة البرنامج وآخر الأخطاء، ويطلع نص جاهز ينرسل للدعم بالواتساب أو الإيميل.",
+   "بطاقة «الدعم الفني» بالإعدادات: المدير يشوف كل البلاغات ويعلّمها انرسلت أو انحلّت، ويكتب رقم واتساب الدعم.",
+   "ترتيب داخلي للبرنامج وفحص تلقائي شامل قبل كل إصدار، حتى الأخطاء تنكشف قبل ما توصل للمختبرات."
   ],
-  "size": 22920884,
-  "sha256": "ecd1ca5456c1c1bfbf6224f11ce0e5de27a2d428e8739388b3e02e38f6adafa0",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.8/LabNova-Setup-1.5.8.exe"
+  "size": 22949212,
+  "sha256": "9b03e85a8e1f959a262b8185507c47a175fe60afa7afc0c82693a20423764aeb",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.9/LabNova-Setup-1.5.9.exe"
  },
- "sig": "vO3aZFi10EZd-a4aD2Yb9UVlEvBvzANpYI3YEOm24Gvu5akf-3dLhH1x5zUtuo1hZgCcomdVMZsqhDmtEnGmBw"
+ "sig": "gDcKzE7O5l6C0zd9GH7F0BsmIurCsA05mv_yLF0cNCdDM6onLECSqkHNZRjR_p2FGQbZaHcBhYSKNp7RGalVDA"
 }
