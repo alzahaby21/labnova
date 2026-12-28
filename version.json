@@ -2,17 +2,16 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "date": "2026-12-28",
-  "title": "LabNova 1.6.0",
+  "title": "LabNova 1.6.1",
   "notes": [
-   "تفعيل المفتاح صار أسهل: تگدر تلصق رسالة المورّد كلها، والبرنامج يطلّع المفتاح منها وحده.",
-   "إذا انرفض المفتاح، الرسالة توضّح السبب وشنو تسوي، وتعرض رمز الحاسبة إذا كان المفتاح لحاسبة ثانية.",
-   "المختبر اللي انتهت تجربته يگدر يحدّث البرنامج."
+   "زر «اطلب تفعيل من المورّد» بصفحة الترخيص: يرسل رمز الحاسبة واسم المختبر برسالة واتساب جاهزة، بدون كتابة باليد.",
+   "الطلب بيه علامة فحص، فإذا انغيّر حرف وقت النسخ ينكشف قبل ما ينطلع المفتاح."
   ],
-  "size": 22945085,
-  "sha256": "ca0376fd9908db6b4a8affb3639c20e32934f92c7b94c52a2e58b595f66db0c2",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.0/LabNova-Setup-1.6.0.exe"
+  "size": 22952782,
+  "sha256": "861fa3740743481a0855c8a88b6472550337caf4a1951f946a6eeef1fb7945e4",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.1/LabNova-Setup-1.6.1.exe"
  },
- "sig": "2i1SBimN9fMQsNWuYKSzHahq4I0FQ-0XhzR0YcAn5e4Cvdk_-9wSjVwT9O-itaUrAyCWe_ma8ihFEXFWTzwwDQ"
+ "sig": "EBsQSZPQJ6NXZUeN3IU7c-FY7HF-_RMKS7MGY7LdDyIo095JOrG6IWaTI-UPEAA1xxvO6Tq7jIHpsZ_OY6sKCw"
 }
