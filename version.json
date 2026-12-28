@@ -2,17 +2,17 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.5.9",
-  "date": "2026-12-27",
-  "title": "LabNova 1.5.9",
+  "version": "1.6.0",
+  "date": "2026-12-28",
+  "title": "LabNova 1.6.0",
   "notes": [
-   "زر «بلّغ عن مشكلة» بأعلى كل صفحة: الموظف يكتب شنو صار بجملة، والبرنامج يضيف وحده الصفحة والوقت ونسخة البرنامج وآخر الأخطاء، ويطلع نص جاهز ينرسل للدعم بالواتساب أو الإيميل.",
-   "بطاقة «الدعم الفني» بالإعدادات: المدير يشوف كل البلاغات ويعلّمها انرسلت أو انحلّت، ويكتب رقم واتساب الدعم.",
-   "ترتيب داخلي للبرنامج وفحص تلقائي شامل قبل كل إصدار، حتى الأخطاء تنكشف قبل ما توصل للمختبرات."
+   "تفعيل المفتاح صار أسهل: تگدر تلصق رسالة المورّد كلها، والبرنامج يطلّع المفتاح منها وحده.",
+   "إذا انرفض المفتاح، الرسالة توضّح السبب وشنو تسوي، وتعرض رمز الحاسبة إذا كان المفتاح لحاسبة ثانية.",
+   "المختبر اللي انتهت تجربته يگدر يحدّث البرنامج."
   ],
-  "size": 22949212,
-  "sha256": "9b03e85a8e1f959a262b8185507c47a175fe60afa7afc0c82693a20423764aeb",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.5.9/LabNova-Setup-1.5.9.exe"
+  "size": 22945085,
+  "sha256": "ca0376fd9908db6b4a8affb3639c20e32934f92c7b94c52a2e58b595f66db0c2",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.0/LabNova-Setup-1.6.0.exe"
  },
- "sig": "gDcKzE7O5l6C0zd9GH7F0BsmIurCsA05mv_yLF0cNCdDM6onLECSqkHNZRjR_p2FGQbZaHcBhYSKNp7RGalVDA"
+ "sig": "2i1SBimN9fMQsNWuYKSzHahq4I0FQ-0XhzR0YcAn5e4Cvdk_-9wSjVwT9O-itaUrAyCWe_ma8ihFEXFWTzwwDQ"
 }
