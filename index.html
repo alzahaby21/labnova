@@ -457,8 +457,51 @@ html.mob .mob-note{display:block}
 .js:not(.lite) [data-r].in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(max-width:700px){.sec{padding:96px 0}.hero{padding-top:120px}.strip{padding-top:110px}.who{padding:80px 0}}
+
+/* pricing */
+.pr-sw{display:inline-flex;gap:4px;padding:5px;margin-top:34px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px var(--line),var(--sh1)}
+.pr-sw button{border:0;background:none;cursor:pointer;height:46px;padding:0 22px;border-radius:999px;font:600 15px var(--disp);color:var(--ink2);transition:background .25s var(--ease),color .25s}
+.pr-sw button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.pr-sw small{font:500 12px var(--body);color:var(--gold);margin-inline-start:6px}
+.pr-sw button[aria-pressed="true"] small{color:var(--gold2)}
+.pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px;align-items:stretch}
+.pr-card{position:relative;display:flex;flex-direction:column;border-radius:28px;padding:34px 30px 30px;background:#fff;box-shadow:0 0 0 1px var(--line),var(--sh2)}
+.pr-card.hot{background:var(--navy);color:#e7f0f4;box-shadow:0 0 0 1px rgba(234,209,143,.35),var(--sh3);overflow:hidden}
+.pr-card.hot::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 50% at 80% 0%,rgba(20,184,166,.3),transparent 70%),radial-gradient(60% 40% at 0% 100%,rgba(201,162,74,.18),transparent 70%);pointer-events:none}
+.pr-card>*{position:relative}
+.pr-tag{display:inline-block;align-self:flex-start;margin-bottom:12px;font:600 12.5px var(--body);padding:5px 12px;border-radius:999px;background:linear-gradient(90deg,var(--gold2),#f5e4b6);color:var(--ink)}
+.pr-name{font:700 23px var(--disp)}
+@media(min-width:961px){.pr-card:not(.hot) .pr-name{margin-top:41px}}
+.pr-for{margin:6px 0 0;color:var(--mute);font-size:15px;line-height:1.6}
+.pr-card.hot .pr-for{color:#9fb6c3}
+.pr-price{margin-top:26px;min-height:112px}
+.pr-num{display:flex;align-items:baseline;gap:8px;font:700 clamp(38px,4vw,48px)/1 var(--disp);letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.pr-num span{font:500 15px var(--body);letter-spacing:0;color:var(--mute)}
+.pr-card.hot .pr-num span{color:#9fb6c3}
+.pr-per{margin:10px 0 0;font-size:14.5px;color:var(--mute);line-height:1.6}
+.pr-card.hot .pr-per{color:#b9ccd6}
+.pr-per b{color:var(--teal2);font-weight:600}.pr-card.hot .pr-per b{color:#7fe0d3}
+.pr .o-own,.pr.own .o-yr{display:none}.pr.own .o-own{display:block}
+.pr-lim{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 0;padding:18px 0;border-block:1px solid var(--line)}
+.pr-card.hot .pr-lim{border-color:rgba(255,255,255,.12)}
+.pr-lim div{font-size:14px;color:var(--mute)}.pr-card.hot .pr-lim div{color:#9fb6c3}
+.pr-lim b{display:block;font:700 22px var(--disp);color:var(--ink)}.pr-card.hot .pr-lim b{color:#fff}
+.pr-card ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:10px;font-size:15.5px}
+.pr-card li{display:flex;gap:10px;align-items:flex-start;line-height:1.55}
+.pr-card li svg{flex:0 0 18px;width:18px;height:18px;margin-top:3px;color:var(--teal)}
+.pr-card.hot li svg{color:#7fe0d3}
+.pr-card .btn{margin-top:auto;width:100%}
+.pr-card.hot .btn.light{background:linear-gradient(90deg,var(--gold2),#f5e4b6)}
+.pr-all{max-width:980px;margin:22px auto 0;border-radius:24px;padding:26px 30px;background:linear-gradient(180deg,#fff,#f4f9f8);box-shadow:inset 0 0 0 1px var(--line)}
+.pr-all h3{font-size:18px;margin:0 0 14px}
+.pr-all ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 22px;font-size:15px;color:var(--ink2)}
+.pr-all li{display:flex;gap:9px;align-items:flex-start;line-height:1.55}
+.pr-all li svg{flex:0 0 17px;width:17px;height:17px;margin-top:3px;color:var(--teal)}
+.pr-note{max-width:980px;margin:18px auto 0;text-align:center;color:var(--mute);font-size:14.5px;line-height:1.8}
+@media(max-width:960px){.pr-grid{grid-template-columns:minmax(0,1fr);max-width:520px;margin-inline:auto}.pr-all ul{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pr-all ul{grid-template-columns:minmax(0,1fr)}.pr-card{padding:30px 22px 24px}.pr-sw button{padding:0 16px;font-size:14px}.pr-all{padding:22px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://labnovaiq.com/#org", "name": "الذهبي جروب", "url": "https://labnovaiq.com/", "logo": "https://labnovaiq.com/img/icon.svg", "email": "info@alzahabygroup.com", "sameAs": ["https://www.instagram.com/labnovaiq/", "https://www.facebook.com/profile.php?id=61597920136485"]}, {"@type": "WebSite", "name": "LabNova", "url": "https://labnovaiq.com/", "inLanguage": "ar"}, {"@type": "SoftwareApplication", "name": "LabNova", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "inLanguage": "ar", "url": "https://labnovaiq.com/", "description": "نظام عربي لإدارة المختبرات الطبية", "publisher": {"@id": "https://labnovaiq.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://labnovaiq.com/#org", "name": "الذهبي جروب", "url": "https://labnovaiq.com/", "logo": "https://labnovaiq.com/img/icon.svg", "email": "info@alzahabygroup.com", "sameAs": ["https://www.instagram.com/labnovaiq/", "https://www.facebook.com/profile.php?id=61597920136485"]}, {"@type": "WebSite", "name": "LabNova", "url": "https://labnovaiq.com/", "inLanguage": "ar"}, {"@type": "SoftwareApplication", "name": "LabNova", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "inLanguage": "ar", "url": "https://labnovaiq.com/", "description": "نظام عربي لإدارة المختبرات الطبية", "offers": {"@type": "AggregateOffer", "priceCurrency": "IQD", "lowPrice": "250000", "highPrice": "1800000", "offerCount": "6"}, "publisher": {"@id": "https://labnovaiq.com/#org"}}]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -478,11 +521,11 @@ html.mob .mob-note{display:block}
 
 <header class="hd"><div class="hd-in">
   <a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
-  <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#all">كل الميزات</a><a href="#why">شنو يميّزه</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#pharmacy">الصيدلية</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة</a><a href="check.html">الحاسبة</a><a href="#who">منو إحنا</a></nav>
+  <nav class="nav"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#all">كل الميزات</a><a href="#why">شنو يميّزه</a><a href="#screens">الشاشات</a><a href="#pharmacy">الصيدلية</a><a href="#devices">ربط الأجهزة</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة</a><a href="check.html">الحاسبة</a><a href="#who">منو إحنا</a></nav>
   <a class="btn dark" href="#download">تنزيل مجاني</a>
   <button class="mbtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mnav"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
-<nav class="mnav" id="mnav" aria-label="أقسام الصفحة"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#all">كل الميزات</a><a href="#why">شنو يميّزه</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#pharmacy">الصيدلية</a><a href="#devices">ربط الأجهزة</a><a href="#faq">الأسئلة الشائعة</a><a href="#download">التنزيل</a><a href="check.html">احسب خسائر مختبرك</a><a href="#who">منو إحنا</a></nav>
+<nav class="mnav" id="mnav" aria-label="أقسام الصفحة"><a href="#how">شلون يشتغل</a><a href="#features">المزايا</a><a href="#all">كل الميزات</a><a href="#why">شنو يميّزه</a><a href="#video">الفيديو</a><a href="#screens">الشاشات</a><a href="#pharmacy">الصيدلية</a><a href="#devices">ربط الأجهزة</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة الشائعة</a><a href="#download">التنزيل</a><a href="check.html">احسب خسائر مختبرك</a><a href="#who">منو إحنا</a></nav>
 </header>
 
 <main id="top">
@@ -742,6 +785,64 @@ html.mob .mob-note{display:block}
   </div>
 </section>
 
+<section class="sec pr own" id="pricing" style="padding-top:56px">
+  <div class="wrap">
+    <div class="center" data-r>
+      <div class="eyebrow">الأسعار</div>
+      <h2 class="h2">سعر واضح،<br><span class="soft">وكل الميزات بكل باقة.</span></h2>
+      <p class="sub">الفرق بين الباقات بعدد حسابات الأطباء والموظفين بس. اختار تدفع مرة وحدة وتملك النظام، لو تشترك بالسنة.</p>
+      <div class="pr-sw" role="group" aria-label="طريقة الدفع"><button type="button" data-m="own" aria-pressed="true">ملكية دائمة<small>تدفع مرة وحدة</small></button><button type="button" data-m="yr" aria-pressed="false">اشتراك سنوي</button></div>
+    </div>
+    <div class="pr-grid">
+      <article class="pr-card" data-r>
+        <h3 class="pr-name">مختبر</h3>
+        <p class="pr-for">لمختبر واحد، من الاستقبال للتقرير.</p>
+        <div class="pr-price">
+          <div class="o-yr"><div class="pr-num">250,000<span>دينار / سنة</span></div><p class="pr-per">اشتراك سنوي، يشمل الدعم والتحديثات.</p></div>
+          <div class="o-own"><div class="pr-num">500,000<span>دينار</span></div><p class="pr-per">تدفعها مرة وحدة، و<b>أول سنة دعم ببلاش</b>.<br>بعدها الدعم والتحديثات 100,000 دينار بالسنة.</p></div>
+        </div>
+        <div class="pr-lim"><div><b>20</b>حساب طبيب</div><div><b>6</b>مستخدم بالمختبر</div></div>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>كل ميزات النظام، ومنها:</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>تقرير بشعار واسم مختبرك</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>النتيجة توصل المريض على الواتساب</li></ul>
+        <a class="btn dark" href="https://wa.me/9647838980809?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%C2%BB%20%D9%85%D9%86%20LabNova" target="_blank" rel="noopener">اطلب هالباقة</a>
+      </article>
+      <article class="pr-card hot" data-r><span class="pr-tag">ننصح بيها إذا تشتغل ويا أطباء</span>
+        <h3 class="pr-name">مختبر + أطباء</h3>
+        <p class="pr-for">لمختبر يستلم مرضى من أطباء كثار ويريد يرسلهم نتائجهم.</p>
+        <div class="pr-price">
+          <div class="o-yr"><div class="pr-num">400,000<span>دينار / سنة</span></div><p class="pr-per">اشتراك سنوي، يشمل الدعم والتحديثات.</p></div>
+          <div class="o-own"><div class="pr-num">1,000,000<span>دينار</span></div><p class="pr-per">تدفعها مرة وحدة، و<b>أول سنة دعم ببلاش</b>.<br>بعدها الدعم والتحديثات 150,000 دينار بالسنة.</p></div>
+        </div>
+        <div class="pr-lim"><div><b>60</b>حساب طبيب</div><div><b>12</b>مستخدم بالمختبر</div></div>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>كل ميزات النظام، ومنها:</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>رابط آمن، كل طبيب يشوف مرضاه بس</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>عمولات الأطباء محسوبة تلقائياً</li></ul>
+        <a class="btn light" href="https://wa.me/9647838980809?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D9%85%D8%AE%D8%AA%D8%A8%D8%B1%20%2B%20%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1%C2%BB%20%D9%85%D9%86%20LabNova" target="_blank" rel="noopener">اطلب هالباقة</a>
+      </article>
+      <article class="pr-card" data-r>
+        <h3 class="pr-name">مجمع</h3>
+        <p class="pr-for">لمجمع طبي أو مختبر كبير بموظفين وأطباء هواية.</p>
+        <div class="pr-price">
+          <div class="o-yr"><div class="pr-num">700,000<span>دينار / سنة</span></div><p class="pr-per">اشتراك سنوي، يشمل الدعم والتحديثات.</p></div>
+          <div class="o-own"><div class="pr-num">1,800,000<span>دينار</span></div><p class="pr-per">تدفعها مرة وحدة، و<b>أول سنة دعم ببلاش</b>.<br>بعدها الدعم والتحديثات 250,000 دينار بالسنة.</p></div>
+        </div>
+        <div class="pr-lim"><div><b>500</b>حساب طبيب</div><div><b>50</b>مستخدم بالمختبر</div></div>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>كل ميزات النظام، ومنها:</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>صيدلية ووصفات مربوطة بالمختبر</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>صلاحيات لكل موظف حسب شغله</li></ul>
+        <a class="btn dark" href="https://wa.me/9647838980809?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%A7%D9%82%D8%A9%20%C2%AB%D9%85%D8%AC%D9%85%D8%B9%C2%BB%20%D9%85%D9%86%20LabNova" target="_blank" rel="noopener">اطلب هالباقة</a>
+      </article>
+    </div>
+    <div class="pr-all" data-r>
+      <h3>بكل الباقات</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>يشتغل على حاسبة مختبرك حتى لو انقطع النت</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>الصندوق باسم كل موظف</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>نسخ احتياطي تلقائي ومشفّر</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>بيانات المرضى تبقى عندك، ما توصلنا</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>سجل لكل تعديل بالنظام</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>تجربة 14 يوم مجاناً قبل ما تدفع</li>
+      </ul>
+    </div>
+    <p class="pr-note">الملكية تكدر تقسّطها. ربط أجهزة التحليل نتأكد منه حسب موديل جهازك قبل الاتفاق. الأسعار بالدينار العراقي.<br><a href="https://wa.me/9647838980809?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20LabNova" target="_blank" rel="noopener">اسألنا على واتساب</a> عن أي باقة، أو <a href="#download">جرّبه مجاناً</a>.</p>
+  </div>
+</section>
+
 <section class="sec" id="faq" style="padding-top:56px">
   <div class="wrap">
     <div class="center" data-r>
@@ -753,6 +854,7 @@ html.mob .mob-note{display:block}
       <details><summary>يشتغل إذا الإنترنت قطع؟</summary><div class="a">إي. الاستقبال والقبض واستلام النتائج من الأجهزة والطباعة كلها تشتغل على شبكة المختبر الداخلية. الإنترنت تحتاجه بس حتى الطبيب يفتح نتائج مرضاه من برّا المختبر، وحتى ترسل التقرير على الواتساب.</div></details>
       <details><summary>شلون الطبيب يشوف نتائج مرضاه من برّا المختبر؟</summary><div class="a">من الإعدادات تشغّل «الوصول من برّا»، فيصير للمختبر رابط آمن (https). كل طبيب يدخل بحسابه ويشوف مرضاه هو بس. تگدر تطفيه بأي وقت، ولمن تطفيه تنقطع كل الجلسات اللي من برّا.</div></details>
       <details><summary>شنو أجهزة التحليل اللي ينربط بيها؟</summary><div class="a">أي جهاز يرسل نتائجه بـ ASTM أو HL7، سواء بكيبل RS-232 أو بالشبكة TCP/IP. قبل لا تعتمد على الربط، افتح دليل جهازك على قسم LIS أو Host Interface وتأكد إنه يدعم واحد منهم.</div></details>
+      <details><summary>شكد سعر LabNova؟</summary><div class="a">ثلاث باقات: «مختبر» 250,000 دينار بالسنة أو 500,000 ملكية دائمة، و«مختبر + أطباء» 400,000 بالسنة أو مليون ملكية، و«مجمع» 700,000 بالسنة أو مليون و800 ألف ملكية. كل الميزات بكل الباقات، والفرق بعدد الأطباء والموظفين. التفاصيل بقسم <a href="#pricing">الأسعار</a>.</div></details>
       <details><summary>شنو يصير إذا خلصت التجربة أو الاشتراك؟</summary><div class="a">البيانات ما تنمسح أبداً. لمن تخلص التجربة، النظام يصير للقراءة بس: تشوف النتائج وتطبع وتاخذ نسخة احتياطية، لحد ما تفعّل الترخيص. وإذا انتهى اشتراك سنوي، عندك 15 يوم سماح يشتغل بيها النظام عادي قبل ما يصير للقراءة بس.</div></details>
       <details><summary>شلون أحمي بياناتي من عطل الحاسبة؟</summary><div class="a">النظام ياخذ نسخة احتياطية تلقائية، وتگدر تفعّل نسخ مشفّرة بكلمة سر تنحفظ بمكان ثاني تختاره. والنسخة المشفّرة ما تنفتح بدون كلمة السر.</div></details>
       <details><summary>شلون أتواصل وياكم للدعم أو الاشتراك؟</summary><div class="a">اكتبلنا على <a href="mailto:info@alzahabygroup.com" dir="ltr">info@alzahabygroup.com</a> واذكر اسم مختبرك ومدينتك، ونرجعلك.</div></details>
@@ -983,5 +1085,7 @@ else io(r, (e, ob) => { if (e.isIntersecting) { e.target.classList.add('in'); ob
 });
 </script>
 <a href="https://wa.me/9647838980809?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20LabNova" target="_blank" rel="noopener" style="position:fixed;bottom:18px;left:18px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:#0f766e;color:#fff;padding:12px 18px;border-radius:99px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px #0004"><svg width="22" height="22" aria-hidden="true"><use href="#wa-ic"/></svg>اسألنا واتساب</a>
+
+<script>(function(){var s=document.getElementById('pricing');if(!s)return;var bs=s.querySelectorAll('.pr-sw button');bs.forEach(function(b){b.addEventListener('click',function(){s.classList.toggle('own',b.dataset.m==='own');bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})})})();</script>
 </body>
 </html>
