@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ربط جهاز التحليل بالحاسبة | دليل ASTM وHL7 للمختبر</title>
+<meta name="description" content="شلون تربط جهاز التحليل بالحاسبة ونظام المختبر: الفرق بين ASTM وHL7، الكيبل RS-232 لو الشبكة، شنو تسأل الوكيل، وليش النتيجة ما توصل."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/img/icon.svg"><link rel="canonical" href="https://labnovaiq.com/lab-analyzer-connection.html"><meta property="og:type" content="article"><meta property="og:locale" content="ar_IQ"><meta property="og:site_name" content="LabNova">
+<meta property="og:title" content="شلون تربط جهاز التحليل بالحاسبة؟ دليل ASTM وHL7 للمختبر"><meta property="og:description" content="شلون تربط جهاز التحليل بالحاسبة ونظام المختبر: الفرق بين ASTM وHL7، الكيبل RS-232 لو الشبكة، شنو تسأل الوكيل، وليش النتيجة ما توصل."><meta property="og:url" content="https://labnovaiq.com/lab-analyzer-connection.html"><meta property="og:image" content="https://labnovaiq.com/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:#0b2536;font:17px/1.85 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+.w{max-width:820px;margin:auto;padding-inline:18px}header{background:#0b2536;color:#fff;padding-block:22px 40px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;max-width:820px;margin:auto;padding-inline:18px}nav a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}nav b{font-family:Alexandria;font-size:18px}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.45}h1{font-size:clamp(28px,5vw,42px);margin:22px 0 10px}h2{font-size:25px;margin:44px 0 10px}h3{font-size:18px;margin:22px 0 4px}
+header p{color:#c9dcdf;margin:0}.s{overflow-x:auto}table{width:100%;border-collapse:collapse}th{background:#0f766e;color:#fff;text-align:start}td,th{padding:11px 12px;border-bottom:1px solid #d5e0e2;vertical-align:top}
+.n{background:#eef5f4;border-radius:12px;padding:16px 20px;margin-block:22px}.c{background:#0f766e;color:#fff;border-radius:16px;padding:26px 24px;margin-block:44px}.c h2{margin:0 0 6px}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:12px;background:#e9c873;color:#0b2536;font-weight:600;text-decoration:none;margin:14px 0 0 10px}.b.o{background:none;color:#fff;border:2px solid #fff}
+a{color:#0f766e}li{margin-bottom:6px}footer{background:#0b2536;color:#c9dcdf;padding-block:26px}footer a{color:#fff}small{color:#4d6572;font-size:15px}</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "شلون تربط جهاز التحليل بالحاسبة؟ دليل ASTM وHL7 للمختبر", "description": "شلون تربط جهاز التحليل بالحاسبة ونظام المختبر: الفرق بين ASTM وHL7، الكيبل RS-232 لو الشبكة، شنو تسأل الوكيل، وليش النتيجة ما توصل.", "inLanguage": "ar", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "image": "https://labnovaiq.com/img/og.jpg", "mainEntityOfPage": "https://labnovaiq.com/lab-analyzer-connection.html", "author": {"@type": "Organization", "name": "LabNova", "url": "https://labnovaiq.com/"}, "publisher": {"@type": "Organization", "name": "الذهبي جروب"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أحتاج إنترنت حتى يشتغل الربط؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. الربط يصير على شبكة المختبر الداخلية أو بالكيبل، وما يحتاج إنترنت."}}, {"@type": "Question", "name": "كل أجهزة التحليل تنربط؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. لازم الجهاز يدعم إرسال النتائج بـ ASTM أو HL7. بعض الأجهزة الصغيرة ما بيها هالميزة، وبعضها يحتاج تفعيل من الشركة."}}, {"@type": "Question", "name": "شنو الـ Middleware؟", "acceptedAnswer": {"@type": "Answer", "text": "برنامج وسيط بين الأجهزة وبرنامج المختبر، تستخدمه المختبرات الكبيرة اللي بيها أجهزة هواية. أغلب المختبرات يكفيها برنامج مختبر يستلم من الجهاز مباشرة."}}, {"@type": "Question", "name": "أكدر أربط أكثر من جهاز بنفس الحاسبة؟", "acceptedAnswer": {"@type": "Answer", "text": "إي، كل جهاز بمنفذ أو رقم Port خاص بيه. بالكيبل، كل جهاز يحتاج منفذ COM خاص بيه."}}]}]</script></head><body>
+<header><nav><a href="/"><svg viewBox="0 0 200 200" width="32" aria-hidden="true"><path d="M100 10 178 55v90l-78 45-78-45V55z" fill="#0b2536" stroke="#2dd4bf" stroke-width="10"/><path d="M100 44c4 34 22 52 56 56-34 4-52 22-56 56-4-34-22-52-56-56 34-4 52-22 56-56z" fill="#e9c873"/></svg><b>LabNova</b></a><a href="/#pricing">الأسعار</a><a href="/check.html">احسب خسائر مختبرك</a><a href="/lab-license-iraq.html">إجازة المختبر</a><a href="/lab-software-iraq.html">برنامج المختبر</a><a href="/lab-analyzer-connection.html">ربط الأجهزة</a></nav>
+<div class="w"><h1>شلون تربط جهاز التحليل بالحاسبة؟ دليل ASTM وHL7 للمختبر</h1><p>شنو تسأل الوكيل، وشنو الكيبل، وليش النتيجة أحياناً ما توصل، بكلام بسيط.</p></div></header><main class="w">
+<div class="n"><b>الجواب المختصر:</b> الجهاز يرسل النتيجة للحاسبة بلغة اسمها ASTM أو HL7، عن طريق كيبل RS-232 لو عن طريق الشبكة (TCP/IP). برنامج المختبر يستلمها ويحطها بملف المريض بدون ما أحد يكتبها. قبل ما تشتري، تأكد من دليل جهازك إنه يدعم واحد منهم، وإن برنامج المختبر يدعمه هم.</div>
+
+<h2>ليش تربط الجهاز أصلاً؟</h2>
+<p>بدون ربط، الموظف يقرا الرقم من شاشة الجهاز أو من الورقة ويكتبه بالحاسبة. بيوم زحمة هذا يعني عشرات الأرقام تنكتب باليد، وكل رقم ممكن يتبدّل أو ينكتب بملف مريض ثاني. ويا الربط، النتيجة تنتقل مثل ما طلعت من الجهاز، والموظف يراجعها ويعتمدها بس.</p>
+
+<h2>ASTM لو HL7: شنو الفرق؟</h2>
+<div class="s"><table><thead><tr><th></th><th>ASTM</th><th>HL7</th></tr></thead><tbody>
+<tr><td>شنو هو</td><td>لغة قديمة معمولة لأجهزة المختبر، تسمعها هم باسم LIS2 أو E1394</td><td>لغة أوسع تستخدمها المستشفيات والأنظمة الطبية، غالباً نسخة 2.x</td></tr>
+<tr><td>وين تلگاها</td><td>أجهزة كثيرة، خصوصاً الأقدم والمتوسطة</td><td>أجهزة أحدث، وأجهزة تدعم الثنتين</td></tr>
+<tr><td>الكيبل</td><td>RS-232 أو الشبكة</td><td>غالباً الشبكة</td></tr>
+<tr><td>شلون تبين بالدليل</td><td>سطور تبدي بحروف مثل H| و P| و O| و R| و L|</td><td>رسائل تبدي بـ MSH، والنتيجة برسالة ORU^R01</td></tr>
+</tbody></table></div>
+<p>أجهزة كثيرة تدعم الاثنين. إذا جهازك يدعمهم، اختار اللي برنامج مختبرك يدعمه أحسن، ولا تغيّر بعدين بدون سبب.</p>
+
+<h2>بالكيبل لو بالشبكة؟</h2>
+<h3>كيبل RS-232 (المنفذ التسلسلي)</h3>
+<p>كيبل بطرفين، طرف بالجهاز وطرف بالحاسبة. أغلب الحاسبات الحديثة ما بيها هالمنفذ، فتحتاج محوّل USB إلى RS-232. لازم الإعدادات تكون نفسها بالجهاز والحاسبة: السرعة (Baud rate، هواية أجهزة تستخدم 9600)، وعدد البتات، والـ Parity، والـ Stop bits. إذا وحدة منهن مختلفة، النتيجة توصل حروف غريبة أو ما توصل أبداً. وبعض الأجهزة تحتاج كيبل نوعه Null modem، مو كيبل عادي.</p>
+<h3>الشبكة (TCP/IP)</h3>
+<p>الجهاز والحاسبة على نفس شبكة المختبر، بكيبل إنترنت عادي أو عن طريق الراوتر. تحتاج تعرف شغلتين: عنوان IP، ورقم المنفذ (Port). وتحتاج تعرف منو يتصل بمنو: هل الجهاز يتصل بالحاسبة، لو الحاسبة تتصل بالجهاز. هذا مكتوب بالدليل، وغلطه أكثر سبب إن الربط ما يشتغل بأول يوم.</p>
+
+<h2>اتجاه واحد لو اتجاهين؟</h2>
+<ul><li><b>اتجاه واحد:</b> الجهاز يرسل النتائج بس. الموظف يدخّل رقم العينة بالجهاز، والنتيجة ترجع للبرنامج وتنربط بالمريض برقم العينة.</li><li><b>اتجاهين (Host query):</b> الجهاز يقرا باركود الأنبوب ويسأل البرنامج: شنو التحاليل المطلوبة لهالعينة؟ البرنامج يجاوبه، والجهاز يشتغل عليها وحده. هذا يوفر وقت ويقلل الغلط، بس لازم الجهاز والبرنامج يدعمونه الاثنين.</li></ul>
+
+<h2>شنو تسأل وكيل الجهاز قبل ما تشتري؟</h2>
+<ol><li>الجهاز يدعم ASTM لو HL7؟ وأي نسخة؟</li><li>بالكيبل لو بالشبكة، لو الاثنين؟</li><li>يدعم اتجاهين (Host query)، لو يرسل بس؟</li><li>عندكم ملف «LIS protocol» أو «Host interface manual» للجهاز؟ اطلبه، هذا أهم ملف للربط.</li><li>هاي الميزة تحتاج تفعيل أو رخصة إضافية بالجهاز؟ بعض الشركات تقفلها.</li></ol>
+<p>وإذا عندك الجهاز هسة، افتح دليله وفتّش على كلمات مثل LIS، أو Host، أو Communication، أو Interface.</p>
+
+<h2>ليش النتيجة ما توصل؟ أشهر الأسباب</h2>
+<div class="s"><table><thead><tr><th>المشكلة</th><th>السبب الغالب</th></tr></thead><tbody>
+<tr><td>ما يوصل شي أبداً</td><td>الإرسال للـ LIS مطفي بإعدادات الجهاز، أو الكيبل غلط، أو رقم المنفذ مو نفسه</td></tr>
+<tr><td>توصل حروف ورموز غريبة</td><td>سرعة الكيبل أو الـ Parity مو نفسها بالجهاز والحاسبة</td></tr>
+<tr><td>تشتغل فترة وتوگف</td><td>الحاسبة تنام أو تطفي الشبكة، أو جدار الحماية (Firewall) يسد المنفذ</td></tr>
+<tr><td>النتيجة توصل بس ما تنربط بالمريض</td><td>رقم العينة بالجهاز مو نفسه اللي بالبرنامج</td></tr>
+<tr><td>تحليل واحد ما يوصل والباقي يوصل</td><td>رمز هذا التحليل بالجهاز ما مربوط بالتحليل بالبرنامج</td></tr>
+</tbody></table></div>
+<p>أسرع طريقة تعرف المشكلة: برنامج يحفظ كل شي يرسله الجهاز كما هو. هيچ تشوف هل الجهاز أرسل أصلاً، وشنو أرسل بالضبط.</p>
+
+<div class="c"><h2>LabNova والربط ويا الأجهزة</h2><p>LabNova يستلم النتائج بـ ASTM (وبيه Host query) وبـ HL7 نسخة 2، بالشبكة أو بكيبل RS-232، ويحفظ سجل بكل شي يرسله الجهاز حتى تنحل المشكلة بسرعة. كل جهاز يختلف، فدز لنا اسم جهازك وموديله ونتأكد إلك قبل ما تتفق ويانا.</p><a class="b" href="https://wa.me/9647838980809?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A5%D8%B0%D8%A7%20%D8%AC%D9%87%D8%A7%D8%B2%D9%8A%20%D9%8A%D8%B1%D8%AA%D8%A8%D8%B7%20%D9%88%D9%8A%D8%A7%20LabNova" rel="noopener">اسألنا عن جهازك</a><a class="b o" href="/#pricing">شوف الأسعار</a></div>
+<h2>أسئلة تتكرر</h2>
+<h3>أحتاج إنترنت حتى يشتغل الربط؟</h3><p>لا. الربط يصير على شبكة المختبر الداخلية أو بالكيبل، وما يحتاج إنترنت.</p>
+<h3>كل أجهزة التحليل تنربط؟</h3><p>لا. لازم الجهاز يدعم إرسال النتائج بـ ASTM أو HL7. بعض الأجهزة الصغيرة ما بيها هالميزة، وبعضها يحتاج تفعيل من الشركة.</p>
+<h3>شنو الـ Middleware؟</h3><p>برنامج وسيط بين الأجهزة وبرنامج المختبر، تستخدمه المختبرات الكبيرة اللي بيها أجهزة هواية. أغلب المختبرات يكفيها برنامج مختبر يستلم من الجهاز مباشرة.</p>
+<h3>أكدر أربط أكثر من جهاز بنفس الحاسبة؟</h3><p>إي، كل جهاز بمنفذ أو رقم Port خاص بيه. بالكيبل، كل جهاز يحتاج منفذ COM خاص بيه.</p>
+</main>
+<footer><div class="w">LabNova من الذهبي جروب. <a href="/">الصفحة الرئيسية</a>، <a href="/privacy.html">الخصوصية</a></div></footer></body></html>

@@ -29,6 +29,7 @@
 - [حاسبة خسائر المختبر](https://labnovaiq.com/check.html): أداة مجانية تقدّر شكد يخسر المختبر بالشهر.
 - [شروط فتح مختبر تحليلات مرضية في العراق](https://labnovaiq.com/lab-license-iraq.html): سنوات الخدمة حسب الشهادة، المستمسكات، الامتحان، وتجديد الإجازة.
 - [شلون تختار برنامج مختبرات طبية](https://labnovaiq.com/lab-software-iraq.html): أسئلة قبل الشراء، ومجاني لو مدفوع.
+- [شلون تربط جهاز التحليل بالحاسبة](https://labnovaiq.com/lab-analyzer-connection.html): الفرق بين ASTM وHL7، الكيبل لو الشبكة، وأسباب عدم وصول النتيجة.
 - [سياسة الخصوصية](https://labnovaiq.com/privacy.html)
 
 ## التواصل
