@@ -2,16 +2,15 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "date": "2027-01-01",
-  "title": "LabNova 1.6.2",
+  "title": "LabNova 1.6.3",
   "notes": [
-   "سجل العمليات صار يبيّن اسم كل عملية بالعربي (الصندوق، المخزن، بنك الدم، السيطرة النوعية، الوصفات، الحجوزات، التحقق بخطوتين وغيرها) بدل الرمز.",
-   "المبالغ بسجل العمليات تنكتب واضحة، مثل 175,000 بدل 175000.0."
+   "تصليح شاشة «ربط الأجهزة»: كارت الجهاز المتصل صار يطلع بشكله الطبيعي، بعد ما جان ينضغط ويتخربط من يتصل الجهاز."
   ],
-  "size": 22950244,
-  "sha256": "fb8e09d30669a584a3996b72d0e14825f200936044c3e737b3d701d11d0b595b",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.2/LabNova-Setup-1.6.2.exe"
+  "size": 22952996,
+  "sha256": "007ad5056979947df9298f7056fb805646fc05393740a5f88c2bcc3db81c36aa",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.3/LabNova-Setup-1.6.3.exe"
  },
- "sig": "VlRbV8iymNZjim2wX7BzGx4JrbyK2X56RL9F5D2rNQji1SJew3WFbwmJMqCgwkvj1uP43k6yaQGyIP_dmpCGCg"
+ "sig": "_3_cxecxVQTF5eTinG2sK1pUsNPvI30FumSvfKExpx2B3llbXy95Vvt1nunM2gMdNha6L0bq-psTgsmYXwkvCA"
 }
