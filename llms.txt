@@ -35,6 +35,8 @@
 - [شروط فتح مختبر تحليلات مرضية في العراق](https://labnovaiq.com/lab-license-iraq.html): سنوات الخدمة حسب الشهادة، المستمسكات، الامتحان، وتجديد الإجازة.
 - [شلون تختار برنامج مختبرات طبية](https://labnovaiq.com/lab-software-iraq.html): أسئلة قبل الشراء، ومجاني لو مدفوع.
 - [شلون تربط جهاز التحليل بالحاسبة](https://labnovaiq.com/lab-analyzer-connection.html): الفرق بين ASTM وHL7، الكيبل لو الشبكة، وأسباب عدم وصول النتيجة.
+- [سايد لاب: التحاليل المسموح بها والشروط](https://labnovaiq.com/side-lab-iraq.html): الفحوصات السبعة للمختبر الجانبي في العراق من ضوابط وزارة الصحة.
+- [ربط أجهزة Mindray ببرنامج المختبر](https://labnovaiq.com/mindray-lab-connection.html): BC-5000 و BC-30s و BC-10 و BS-240.
 - [سياسة الخصوصية](https://labnovaiq.com/privacy.html)
 
 ## التواصل
