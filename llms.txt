@@ -37,6 +37,7 @@
 - [شلون تربط جهاز التحليل بالحاسبة](https://labnovaiq.com/lab-analyzer-connection.html): الفرق بين ASTM وHL7، الكيبل لو الشبكة، وأسباب عدم وصول النتيجة.
 - [سايد لاب: التحاليل المسموح بها والشروط](https://labnovaiq.com/side-lab-iraq.html): الفحوصات السبعة للمختبر الجانبي في العراق من ضوابط وزارة الصحة.
 - [ربط أجهزة Mindray ببرنامج المختبر](https://labnovaiq.com/mindray-lab-connection.html): BC-5000 و BC-30s و BC-10 و BS-240.
+- [شلون ترسل نتيجة التحليل للمريض على الواتساب](https://labnovaiq.com/whatsapp-lab-results.html): طريقتين للإرسال، موافقة المريض، ملف PDF، والإشعار التلقائي عبر WhatsApp Business.
 - [سياسة الخصوصية](https://labnovaiq.com/privacy.html)
 
 ## التواصل
