@@ -2,16 +2,16 @@
  "m": {
   "kind": "labnova-update",
   "product": "LabNova",
-  "version": "1.6.1",
-  "date": "2026-12-28",
-  "title": "LabNova 1.6.1",
+  "version": "1.6.2",
+  "date": "2027-01-01",
+  "title": "LabNova 1.6.2",
   "notes": [
-   "زر «اطلب تفعيل من المورّد» بصفحة الترخيص: يرسل رمز الحاسبة واسم المختبر برسالة واتساب جاهزة، بدون كتابة باليد.",
-   "الطلب بيه علامة فحص، فإذا انغيّر حرف وقت النسخ ينكشف قبل ما ينطلع المفتاح."
+   "سجل العمليات صار يبيّن اسم كل عملية بالعربي (الصندوق، المخزن، بنك الدم، السيطرة النوعية، الوصفات، الحجوزات، التحقق بخطوتين وغيرها) بدل الرمز.",
+   "المبالغ بسجل العمليات تنكتب واضحة، مثل 175,000 بدل 175000.0."
   ],
-  "size": 22952782,
-  "sha256": "861fa3740743481a0855c8a88b6472550337caf4a1951f946a6eeef1fb7945e4",
-  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.1/LabNova-Setup-1.6.1.exe"
+  "size": 22950244,
+  "sha256": "fb8e09d30669a584a3996b72d0e14825f200936044c3e737b3d701d11d0b595b",
+  "url": "https://github.com/alzahaby21/labnova/releases/download/v1.6.2/LabNova-Setup-1.6.2.exe"
  },
- "sig": "EBsQSZPQJ6NXZUeN3IU7c-FY7HF-_RMKS7MGY7LdDyIo095JOrG6IWaTI-UPEAA1xxvO6Tq7jIHpsZ_OY6sKCw"
+ "sig": "VlRbV8iymNZjim2wX7BzGx4JrbyK2X56RL9F5D2rNQji1SJew3WFbwmJMqCgwkvj1uP43k6yaQGyIP_dmpCGCg"
 }
