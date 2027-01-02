@@ -111,9 +111,9 @@ section{position:relative}
 @keyframes rise{to{transform:none}}
 .grad{background:linear-gradient(270deg,#0f766e 0%,#0d9488 38%,#14b8a6 62%,#c9a24a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .3em;margin-bottom:-.3em}
 .lead{color:var(--ink2);font-size:clamp(17px,1.6vw,21px);line-height:1.75;max-width:40em;margin:26px auto 0;text-wrap:pretty}
-.fade-up{opacity:0;transform:translateY(16px);animation:fu .9s var(--ease) forwards}
+.fade-up{transform:translateY(16px);animation:fu .9s var(--ease) forwards}
 .lite .fade-up{opacity:1;transform:none;animation:none}
-@keyframes fu{to{opacity:1;transform:none}}
+@keyframes fu{to{transform:none}}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:38px}
 .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;margin-top:22px;color:var(--mute);font-size:14px}
 .facts span{display:inline-flex;align-items:center;gap:7px}
