@@ -19,9 +19,9 @@
 <meta property="og:url" content="https://labnovaiq.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://labnovaiq.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/alexandria-400-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css?v=1">
 <script>
 (function(){var d=document.documentElement,n=navigator,c=n.hardwareConcurrency||8,m=n.deviceMemory||8,s=n.connection&&n.connection.saveData;
 d.classList.add('js');if(c<=2||m<=2||(c<=4&&m<=4)||s||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('lite');})();
@@ -696,8 +696,8 @@ html.mob .mob-note{display:block}
       <h2 class="h2">شاشات تشتغل،<br><span class="soft">مو صور دعاية.</span></h2>
     </div>
     <div class="seg" id="tabs" role="tablist"></div>
-    <div class="view" data-r><div class="pics" id="pics" role="button" tabindex="0" aria-label="تكبير اللقطة"></div></div>
-    <div class="cap-line"><p id="scap"></p><button type="button" class="zoom" id="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>كبّر اللقطة</button></div>
+    <div class="view" data-r><div class="pics" id="pics" role="button" tabindex="0" aria-label="تكبير اللقطة"><img src="img/report.webp?v=153" alt="التقرير — تقرير بهوية مختبرك: ملخص بأول صفحة يبين النتائج اللي تحتاج انتباه، وباركود لكل مراجع، وجاهز للطباعة والـPDF والواتساب." loading="lazy" width="1800" height="1125" class="on"><img src="img/dashboard.webp?v=153" alt="لوحة التحكم — زيارات اليوم والمقبوضات والربح والفحوصات الأكثر طلباً، بنظرة وحدة." loading="lazy" width="1800" height="1125"><img src="img/results.webp?v=153" alt="إدخال النتائج — كل فحص بحدوده الطبيعية، والقيمة غير الطبيعية تتلوّن وحدها." loading="lazy" width="1800" height="1125"><img src="img/finance.webp?v=153" alt="التقارير المالية — الإيراد والكلفة والربح لكل فحص ولكل طبيب محيل." loading="lazy" width="1800" height="1125"><img src="img/cash.webp?v=153" alt="الصندوق — ورديات الموظفين ومطابقة الفلوس عند الإغلاق." loading="lazy" width="1800" height="1125"><img src="img/sendouts.webp?v=153" alt="العينات الخارجية — متابعة الفحوصات المرسلة للمختبرات المرجعية لحد ما ترجع." loading="lazy" width="1800" height="1125"></div></div>
+    <div class="cap-line"><p id="scap">تقرير بهوية مختبرك: ملخص بأول صفحة يبين النتائج اللي تحتاج انتباه، وباركود لكل مراجع، وجاهز للطباعة والـPDF والواتساب.</p><button type="button" class="zoom" id="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>كبّر اللقطة</button></div>
     <p class="note" style="text-align:right">اللقطات من مختبر تجريبي، والأسماء والأرقام بيها للتجربة.</p>
   </div>
 </section>
@@ -909,14 +909,14 @@ html.mob .mob-note{display:block}
     <div class="ft-brand"><a class="brand" href="#top" aria-label="LabNova"><svg viewBox="0 0 200 200"><use href="#mark"/></svg><span dir="ltr">Lab<b>Nova</b></span></a>
       <p>نظام عربي لإدارة المختبرات الطبية، يشتغل على حاسبة مختبرك. من تطوير الذهبي جروب.</p></div>
     <div><h4>النظام</h4><ul><li><a href="#how">شلون يشتغل</a></li><li><a href="#features">المزايا</a></li><li><a href="#all">كل الميزات</a></li><li><a href="#why">شنو يميّزه</a></li><li><a href="#pharmacy">الطبيب والصيدلية</a></li><li><a href="#devices">ربط الأجهزة</a></li><li><a href="#download">التنزيل</a></li></ul></div>
-    <div><h4>المساعدة</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="check.html">احسب خسائر مختبرك (مجاناً)</a></li><li><a href="lab-license-iraq.html">شروط فتح مختبر وتجديد الإجازة</a></li><li><a href="lab-software-iraq.html">شلون تختار برنامج مختبرات</a></li><li><a href="lab-analyzer-connection.html">شلون تربط جهاز التحليل بالحاسبة</a></li><li><a href="lab-offline-software.html">برنامج مختبرات يشتغل بدون إنترنت</a></li><li><a href="best-lab-software-iraq.html">مقارنة برامج المختبرات في العراق</a></li><li><a href="about-labnova.html">شنو هو LabNova؟</a></li><li><a href="side-lab-iraq.html">سايد لاب: التحاليل المسموح بها</a></li><li><a href="mindray-lab-connection.html">ربط أجهزة Mindray</a></li><li><a href="guides.html">كل الأدلة</a></li><li><a class="ft-mail" href="mailto:info@alzahabygroup.com">info@alzahabygroup.com</a></li></ul></div>
+    <div><h4>المساعدة</h4><ul><li><a href="#faq">الأسئلة الشائعة</a></li><li><a href="check.html">احسب خسائر مختبرك (مجاناً)</a></li><li><a href="lab-license-iraq.html">شروط فتح مختبر وتجديد الإجازة</a></li><li><a href="lab-software-iraq.html">شلون تختار برنامج مختبرات</a></li><li><a href="lab-analyzer-connection.html">شلون تربط جهاز التحليل بالحاسبة</a></li><li><a href="lab-offline-software.html">برنامج مختبرات يشتغل بدون إنترنت</a></li><li><a href="best-lab-software-iraq.html">مقارنة برامج المختبرات في العراق</a></li><li><a href="about-labnova.html">شنو هو LabNova؟</a></li><li><a href="side-lab-iraq.html">سايد لاب: التحاليل المسموح بها</a></li><li><a href="mindray-lab-connection.html">ربط أجهزة Mindray</a></li><li><a href="whatsapp-lab-results.html">إرسال النتائج على الواتساب</a></li><li><a href="guides.html">كل الأدلة</a></li><li><a class="ft-mail" href="mailto:info@alzahabygroup.com">info@alzahabygroup.com</a></li></ul></div>
     <div><h4>قانوني</h4><ul><li><a href="privacy.html">سياسة الخصوصية</a></li><li><a href="terms.html">شروط الاستخدام</a></li></ul></div>
   </div>
   <div class="wrap ft-row"><span>LabNova — نظام إدارة المختبرات الطبية</span><span>© 2026 الذهبي جروب · سكاريا، تركيا · <span dir="ltr">LabNova v1.6.3</span></span></div>
 </footer>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="اللقطة بالحجم الكامل"><button type="button" class="lb-x" id="lbx" aria-label="إغلاق">×</button><span class="lb-t" id="lbt"></span><img id="lbi" alt=""></div>
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="/js/lenis.min.js" defer></script>
 <script>
 addEventListener('DOMContentLoaded', () => {
 /* ---- the only settings to change ---- */
