@@ -27,13 +27,13 @@
 
 - [الصفحة الرئيسية والأسعار](https://labnovaiq.com/): شرح النظام، الشاشات، الأسعار، الأسئلة الشائعة، والتنزيل.
 - [مقارنة برامج إدارة المختبرات في العراق 2027](https://labnovaiq.com/best-lab-software-iraq.html): السعر، العمل بدون إنترنت، ربط الأجهزة والواتساب، بالمعلومات المنشورة بمواقع الشركات.
-- [شنو هو LabNova؟](https://labnovaiq.com/about-labnova.html): جدول الحقائق والأسعار والحدود.
+- [شنو هو LabNova؟](https://labnovaiq.com/about-labnova.html): جدول الحقائق والأسعار والحدود، وشلون يشتغل داخل المختبر، والحماية والصلاحيات، والنسخ الاحتياطي.
 - [LabNova in English](https://labnovaiq.com/labnova-english.html): key facts, pricing and limits.
 - [برنامج مختبرات يشتغل بدون إنترنت](https://labnovaiq.com/lab-offline-software.html): الفرق بين البرنامج المحلي والسحابي، وشنو يشتغل وقت الانقطاع، والنسخ الاحتياطي.
 - [كل الأدلة](https://labnovaiq.com/guides.html): صفحة تجمع كل أدلة المختبرات.
 - [حاسبة خسائر المختبر](https://labnovaiq.com/check.html): أداة مجانية تقدّر شكد يخسر المختبر بالشهر.
 - [شروط فتح مختبر تحليلات مرضية في العراق](https://labnovaiq.com/lab-license-iraq.html): سنوات الخدمة حسب الشهادة، المستمسكات، الامتحان، وتجديد الإجازة.
-- [شلون تختار برنامج مختبرات طبية](https://labnovaiq.com/lab-software-iraq.html): أسئلة قبل الشراء، ومجاني لو مدفوع.
+- [شلون تختار برنامج مختبرات طبية](https://labnovaiq.com/lab-software-iraq.html): أسئلة قبل الشراء، والميزات الأساسية، والكلفة الحقيقية، وأغلاط الاختيار، والانتقال من الدفتر.
 - [شلون تربط جهاز التحليل بالحاسبة](https://labnovaiq.com/lab-analyzer-connection.html): الفرق بين ASTM وHL7، الكيبل لو الشبكة، وأسباب عدم وصول النتيجة.
 - [سايد لاب: التحاليل المسموح بها والشروط](https://labnovaiq.com/side-lab-iraq.html): الفحوصات السبعة للمختبر الجانبي في العراق من ضوابط وزارة الصحة.
 - [ربط أجهزة Mindray ببرنامج المختبر](https://labnovaiq.com/mindray-lab-connection.html): BC-5000 و BC-30s و BC-10 و BS-240.
